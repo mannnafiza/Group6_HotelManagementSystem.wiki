@@ -93,7 +93,8 @@ _Reservation.java_
 
 
 _(Room/Meeting/Restaurant/Banquet)Reservation.java_ 
-![Statemachinediagram1](https://user-images.githubusercontent.com/50968138/59881133-9c030600-9363-11e9-85d1-a4eb9216214b.png)  
+![Statemachinediagram1](https://user-images.githubusercontent.com/50968138/59882539-57796980-9367-11e9-94ab-e7e4008cfb60.png)
+ 
   
 _Room/Meeting/Banquet/Restaurant.java
 ![Statemachinediagram3](https://user-images.githubusercontent.com/50968138/59882482-331d8d00-9367-11e9-84f1-467fdb0cb31f.png)
