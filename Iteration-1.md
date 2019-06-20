@@ -59,6 +59,8 @@ Presently there is just one data object to be used as persistent one.
   
 **GOAL**: To achieve a fully working reservation for properly logged in user with room service (if required)  
          _little behind_  
-          (availability check for reservation is pending)
+          * availability check for reservation is pending.
+          * admin and employee credentials need to set up.
+
 
 
