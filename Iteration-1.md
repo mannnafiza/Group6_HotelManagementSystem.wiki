@@ -35,12 +35,8 @@ This module has basically three kinds of users: customer, front desk (employee) 
 ## CRC Cards
 
     The Class Responsibility Collaborator Diagrams for current module are as follows:  
-    * Login/Registration Module
-        
-    * Reservation Module
-      [CRC Card ](https://drive.google.com/file/d/1XeKw8qam8XB0ICcRam8nYNqOc8xfq9cz/view?usp=sharing)
+        [CRC Card ](https://drive.google.com/file/d/1XeKw8qam8XB0ICcRam8nYNqOc8xfq9cz/view?usp=sharing)
     
-    * Room Service Module
 
 
 
