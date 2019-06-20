@@ -72,7 +72,8 @@ Presently there is just one data object to be used as persistent one.
 
 ## Activity Diagrams
 ### Reservation Module
-   ![Reservation Activity Diagram](https://ufile.io/mximgbz4)        
+   ![Reservation Activity Diagram](https://ufile.io/mximgbz4)   
+   [[https://github.com/mannnafiza/Group6_HotelManagementSystem/images/logo.png|alt=octocat]]     
 
 
 
