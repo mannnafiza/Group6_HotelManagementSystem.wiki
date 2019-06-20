@@ -35,7 +35,34 @@ This module has basically three kinds of users: customer, front desk (employee) 
 ## CRC Cards
 
     The Class Responsibility Collaborator Diagrams for current module are as follows:  
+    * Login/Registration Module
         
     * Reservation Module
       [CRC Card ](https://drive.google.com/file/d/1XeKw8qam8XB0ICcRam8nYNqOc8xfq9cz/view?usp=sharing)
-      [README.md]
+    
+    * Room Service Module
+
+
+
+
+
+***
+
+
+## Metrics and Measurements
+### Persistent Data Objects
+    The "username" is shared among all the classes. As soon as the class initiates, it fetches the current user and proceed. 
+Presently there is just one data object to be used as persistent one.  
+
+### Number of Hours Worked
+   Since the start of the project, it took average 4 hours per day.
+
+### Bugs and conflicts
+   1. What if same user reserves for multiple times.
+   2.   
+  
+**GOAL**: To achieve a fully working reservation for properly logged in user with room service (if required)  
+         _little behind_  
+          (availability check for reservation is pending)
+
+
