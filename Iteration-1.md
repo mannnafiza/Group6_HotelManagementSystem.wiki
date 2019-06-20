@@ -87,16 +87,22 @@ Presently there is just one data object to be used as persistent one.
 
 ## State Diagrams
 ### Reservation Module
-_Reservation.java_
+_Reservation.java_  
+  
+
 
 ![Statemachinediagram2](https://user-images.githubusercontent.com/50968138/59882221-7aefe480-9366-11e9-9214-92408a4e52b7.png)    
+  
 
 
-_(Room/Meeting/Restaurant/Banquet)Reservation.java_ 
-![Statemachinediagram1](https://user-images.githubusercontent.com/50968138/59882539-57796980-9367-11e9-94ab-e7e4008cfb60.png)
+_(Room/Meeting/Restaurant/Banquet)Reservation.java_   
+
+![Statemachinediagram1](https://user-images.githubusercontent.com/50968138/59882539-57796980-9367-11e9-94ab-e7e4008cfb60.png)  
+
  
   
-_Room/Meeting/Banquet/Restaurant.java
+_Room/Meeting/Banquet/Restaurant.java  
+
 ![Statemachinediagram3](https://user-images.githubusercontent.com/50968138/59882482-331d8d00-9367-11e9-84f1-467fdb0cb31f.png)
 
 
