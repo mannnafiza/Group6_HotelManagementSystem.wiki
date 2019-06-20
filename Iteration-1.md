@@ -75,7 +75,7 @@ Presently there is just one data object to be used as persistent one.
 
 ## Activity Diagrams
 ### Reservation Module
-   ![Activitydiagram1](https://user-images.githubusercontent.com/50968138/59879113-d918c980-935e-11e9-96b2-6f66c9cc33e2.png)
+   ![Activitydiagram1](https://user-images.githubusercontent.com/50968138/59882910-5a288e80-9368-11e9-92ca-41ecadf0a746.png)
     
  
 
