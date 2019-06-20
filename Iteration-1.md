@@ -62,7 +62,17 @@ Presently there is just one data object to be used as persistent one.
    * availability check for reservation is pending.
    * admin and employee credentials need to set up.   
     
-           
+ 
+
+
+
+
+***
+
+
+## Activity Diagrams
+### Reservation Module
+   ![Reservation Activity Diagram](https://drive.google.com/file/d/1AH5xDekMIlc3JBfd3hIGEOWhR2Ge2Y52/view?usp=sharing)        
 
 
 
