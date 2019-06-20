@@ -85,11 +85,12 @@ Presently there is just one data object to be used as persistent one.
 
 ### Authenticate Class
 ![AuthenticateActivityDiagram](https://user-images.githubusercontent.com/50970066/59886527-23f10c00-9374-11e9-9e71-468626f04126.png)
+
 ### Reservation Module
    ![Activitydiagram1](https://user-images.githubusercontent.com/50968138/59882910-5a288e80-9368-11e9-92ca-41ecadf0a746.png)
-    
- 
 
+### DBHelper Class
+![DBHelperActivityDiagram](https://user-images.githubusercontent.com/50970066/59887823-b6e07500-9379-11e9-8ffc-3afc4d869fa1.png)
 
 
 
