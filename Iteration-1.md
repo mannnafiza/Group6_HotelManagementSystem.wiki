@@ -112,7 +112,7 @@ Presently there is just one data object to be used as persistent one.
 ![LoginActivityDiagram](https://user-images.githubusercontent.com/50970066/59883377-b3dd8880-9369-11e9-8f92-30990dbfe662.png)
 
 ### Registration Module
-![RegistrationActivityDiagram](https://user-images.githubusercontent.com/50970066/59883516-32d2c100-936a-11e9-842c-46d07362b450.png) 
+![RegistrationActivityDiagram](https://user-images.githubusercontent.com/50970066/59919998-e923be00-93dd-11e9-8355-42e05cc92d8e.png)
 
 ### Validate Class 
 ![ValidateActivitydiagram](https://user-images.githubusercontent.com/50970066/59896057-ddafa300-939b-11e9-80c8-0cfff7bd25b8.png)
