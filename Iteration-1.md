@@ -19,7 +19,7 @@ This use case performs the following tasks:
    * Cancel button to clear all the input fields  
    * Takes the user to home(login) screen upon successful login
 
-## The Home(Login) and Registration modules make use of Validate, Authenticate and DBHelper class to perform its operations.
+   The Home(Login) and Registration modules make use of Validate, Authenticate and DBHelper class to perform its operations.
 
 ### Use Case 4: Reservation Module  
 
