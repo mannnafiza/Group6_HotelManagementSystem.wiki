@@ -167,7 +167,7 @@ _(Room/Meeting/Restaurant/Banquet)Reservation.java_
 
  
   
-_Room/Meeting/Banquet/Restaurant.java  
+_Room/Meeting/Banquet/Restaurant.java_  
 
 ![Statemachinediagram3](https://user-images.githubusercontent.com/50968138/59882482-331d8d00-9367-11e9-84f1-467fdb0cb31f.png)
 
