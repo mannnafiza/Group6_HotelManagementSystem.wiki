@@ -54,7 +54,7 @@ This module has basically three kinds of users: customer, front desk (employee) 
 ## Metrics and Measurements
 ### Persistent Data Objects
     The "username" is shared among all the classes. As soon as the class initiates, it fetches the current user and proceed. 
-Presently there is just one data object to be used as persistent one.  
+Presently, there is just one data object to be used as persistent one.  
 
 ### Number of Hours Worked
    Since the start of the project, it took average 4 hours per day.
