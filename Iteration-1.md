@@ -93,6 +93,7 @@ Presently there is just one data object to be used as persistent one.
 ### Bugs and conflicts
    1. What if same user reserves for multiple times.
    2. Just checks whether the password exists in the database or not instead of matching the password for a specific username.
+   3. Should verify the password only if the username is successfully verified first, right now verifying both at the same time.
   
 **GOAL**: To achieve a fully working reservation for properly logged in user with room service (if required)  
 **GOAL ACHIEVE?**: _little behind_  as:
