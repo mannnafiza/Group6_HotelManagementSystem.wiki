@@ -70,7 +70,7 @@ This module has basically two kinds of users: customer, front desk.
 **Reservation Module**  
 [CRC Reservation.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3312111/CRC.Reservation.pdf)
 
-**Room Service**
+**Room Service**  
 [CRC Maker.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3312843/CRC.Maker.pdf)
 
     
