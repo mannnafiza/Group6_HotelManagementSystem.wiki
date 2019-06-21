@@ -107,6 +107,8 @@ Presently there is just one data object to be used as persistent one.
 ### DBHelper Class
 ![DBHelperActivityDiagram](https://user-images.githubusercontent.com/50970066/59887823-b6e07500-9379-11e9-8ffc-3afc4d869fa1.png)
 
+### Room Service
+
 
 
 ***
