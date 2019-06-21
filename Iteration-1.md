@@ -9,7 +9,7 @@ This use case performs the following tasks:
    * Cancel button to clear all the input fields  
    * Takes the user to reservation screen upon successful login
 
-### The registration module involves taking input from the user and storing it into the hotel's database upon validation.
+     The registration module involves taking input from the user and storing it into the hotel's database upon validation.
 This use case performs the following tasks:
    * Prompts the user to fill the registration credentials
    * Contains a link to reach the home(login) screen, in case the user already has an account
@@ -19,7 +19,7 @@ This use case performs the following tasks:
    * Cancel button to clear all the input fields  
    * Takes the user to home(login) screen upon successful login
 
-    The Home(Login) and Registration modules make use of Validate, Authenticate and DBHelper class to perform its operations.
+## The Home(Login) and Registration modules make use of Validate, Authenticate and DBHelper class to perform its operations.
 
 ### Use Case 4: Reservation Module  
 
