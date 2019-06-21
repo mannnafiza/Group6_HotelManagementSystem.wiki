@@ -16,16 +16,25 @@ This use case fulfils the following requirements of user:
        + Number of Hours
        + Date (from)
    * Choose Meal Inclusive/Exclusive
-       + Choose Meal Type Veg/Non-Veg (in case of restaurant)
+       + Choose Meal Type Veg/Non-Veg (in case of a restaurant)
    * Choose Additional Services
    
 This module has basically three kinds of users: customer, front desk (employee) and the administrator.
 
 
 ### Use Case 7: Room Service Module
+The Room Service Module covers the process of the available room service facilities at the hotel.  
+This use case fulfils the following requirements of user:
+* user information
+   + user name
+   + Room Number
+ * Choose Service type
+   + Choose Meal 
+   + House keeping
+ * When service requires
+    + Time (Minutes)
 
-
-
+This module has basically two kinds of users: customer, front desk.
 
 
 ***
@@ -54,7 +63,7 @@ This module has basically three kinds of users: customer, front desk (employee) 
 ## Metrics and Measurements
 ### Persistent Data Objects
     The "username" is shared among all the classes. As soon as the class initiates, it fetches the current user and proceed. 
-Presently, there is just one data object to be used as persistent one.  
+Presently there is just one data object to be used as persistent one.  
 
 ### Number of Hours Worked
    Since the start of the project, it took average 4 hours per day.
@@ -119,7 +128,6 @@ _(Room/Meeting/Restaurant/Banquet)Reservation.java_
 _Room/Meeting/Banquet/Restaurant.java  
 
 ![Statemachinediagram3](https://user-images.githubusercontent.com/50968138/59882482-331d8d00-9367-11e9-84f1-467fdb0cb31f.png)
-
 
 
 
