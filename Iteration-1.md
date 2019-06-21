@@ -8,7 +8,7 @@ This use case performs the following tasks:
    * Contacts the Authenticate class to verify the entered credentials
    * Cancel button to clear all the input fields  
    * Takes the user to reservation screen upon successful login
-
+### 
      The registration module involves taking input from the user and storing it into the hotel's database upon validation.
 This use case performs the following tasks:
    * Prompts the user to fill the registration credentials
