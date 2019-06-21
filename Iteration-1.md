@@ -46,7 +46,7 @@ This module has basically two kinds of users: customer, front desk.
     The Class Responsibility Collaborator Diagrams for current module are provided below:  
       
 **Login, Registration, Validate, AUthenticate and DBHelper Classes**
-[CRC.Login_Registration_Validate_Authenticate_DBHelper.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3312869/CRC.Login_Registration_Validate_Authenticate_DBHelper.pdf)
+
 
 **Reservation Module**  
 [CRC Reservation.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3312111/CRC.Reservation.pdf)
