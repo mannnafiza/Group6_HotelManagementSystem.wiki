@@ -172,5 +172,9 @@ _Room/Meeting/Banquet/Restaurant.java
 ![Statemachinediagram3](https://user-images.githubusercontent.com/50968138/59882482-331d8d00-9367-11e9-84f1-467fdb0cb31f.png)
 
 
+### Room Service
+
+![Activitydiagram1](https://user-images.githubusercontent.com/50972639/59900570-8ca8aa80-93ad-11e9-813c-a96f121ba49a.png)
+
 
 
