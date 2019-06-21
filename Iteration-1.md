@@ -118,6 +118,9 @@ Presently there is just one data object to be used as persistent one.
 ### Home Module
 ![Homestatediagram](https://user-images.githubusercontent.com/50970066/59896176-5ca4db80-939c-11e9-9993-dce333cd590c.png)
 
+### Registration Module
+![RegistrationStateDiagram](https://user-images.githubusercontent.com/50970066/59896448-7eeb2900-939d-11e9-8c30-f7664d4dceb0.png)
+
 ### Reservation Module
 _Reservation.java_  
   
