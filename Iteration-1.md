@@ -115,6 +115,9 @@ Presently there is just one data object to be used as persistent one.
 
 
 ## State Diagrams
+### Home Module
+![Homestatediagram](https://user-images.githubusercontent.com/50970066/59896176-5ca4db80-939c-11e9-9993-dce333cd590c.png)
+
 ### Reservation Module
 _Reservation.java_  
   
