@@ -96,10 +96,10 @@ Presently there is just one data object to be used as persistent one.
 ![RegistrationActivityDiagram](https://user-images.githubusercontent.com/50970066/59883516-32d2c100-936a-11e9-842c-46d07362b450.png) 
 
 ### Validate Class 
-
+![ValidateActivitydiagram](https://user-images.githubusercontent.com/50970066/59896057-ddafa300-939b-11e9-80c8-0cfff7bd25b8.png)
 
 ### Authenticate Class
-
+![AuthenticateActivityDiagram](https://user-images.githubusercontent.com/50970066/59896067-e3a58400-939b-11e9-82eb-fa5eaa5c6623.png)
 
 ### Reservation Module
    ![Activitydiagram1](https://user-images.githubusercontent.com/50968138/59882910-5a288e80-9368-11e9-92ca-41ecadf0a746.png)
