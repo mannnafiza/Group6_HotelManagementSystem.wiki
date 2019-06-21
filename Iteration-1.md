@@ -42,14 +42,14 @@ This module has basically three kinds of users: customer, front desk (employee) 
 
 
 ### Use Case 7: Room Service Module
-The Room Service Module covers the process of the available room service facilities at the hotel.  
-This use case fulfils the following requirements of user:
+### The Room Service Module covers the process of the available room service facilities at the hotel.  
+This use case fulfills the following requirements of the user:
 * user information
    + user name
    + Room Number
  * Choose Service type
    + Choose Meal 
-   + House keeping
+   + Housekeeping
  * When service requires
     + Time (Minutes)
 
@@ -71,7 +71,8 @@ This module has basically two kinds of users: customer, front desk.
 [CRC Reservation.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3312111/CRC.Reservation.pdf)
 
 **Room Service**  
-[CRC Maker.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3312843/CRC.Maker.pdf)
+[CRC Maker.pdf]
+(https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3312843/CRC.Maker.pdf)
 
     
 
