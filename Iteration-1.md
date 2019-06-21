@@ -127,6 +127,9 @@ Presently there is just one data object to be used as persistent one.
 ### Authenticate Class
 ![AuthenticateStateDiagram](https://user-images.githubusercontent.com/50970066/59897387-4a796c00-93a1-11e9-8c5f-bceec777314b.png)
 
+### DBHelper Class
+![DBHelperStateDiagram](https://user-images.githubusercontent.com/50970066/59898039-1784a780-93a4-11e9-9627-40a154a531f4.png)
+
 ### Reservation Module
 _Reservation.java_  
   
