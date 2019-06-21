@@ -129,6 +129,8 @@ Presently there is just one data object to be used as persistent one.
 
 ### Room Service
 
+![Sysmlactivitydiagram1](https://user-images.githubusercontent.com/50972639/59899896-47837900-93ab-11e9-83cd-781ac2eeefaf.png)
+
 
 
 ***
