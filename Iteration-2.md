@@ -22,6 +22,9 @@
 
 **StaffCustomization.java**
 
+![Statemachinediagram4](https://user-images.githubusercontent.com/50968138/61078699-0ee92500-a3d6-11e9-8638-92f4ae72db2e.png)
+
+
 
 ***
 
