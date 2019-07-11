@@ -36,11 +36,33 @@
 ***
 ## Use Case Documentation
 
-**Billing System**
+### Use Case 5: Billing System
+     The billing system .
+
+### Use Case 9: Staff System
+     The staff system manages the data for current staff members.
+
+Admin can perform the following operations:
+* Add new staff member(s).
+* Delete current staff member(s).
+* Update the data of staff member(s).
+* List all staff members.
 
 
-**Staff System**
+### Use Case 8: Inventory System
+     The inventory system .
 
-**Inventory System**
 
-**Admin System**
+
+### Use Case 1: Admin System
+     The admin system manages all the operations in the hotel.
+
+Admin can perform the following operations:
+* Make reservations.
+* Add new Inventory.
+* Place New Orders.
+* Update the Inventory.
+* Add new staff member(s).
+* Delete current staff member(s).
+* Update the data of staff member(s).
+* List all staff members.
