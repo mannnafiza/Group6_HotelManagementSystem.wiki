@@ -19,6 +19,12 @@ For State Diagrams, Click the link below:
 ![Sequencediagram1](https://user-images.githubusercontent.com/50968138/61087663-2088f780-a3eb-11e9-8bc5-257c02f61174.png)
 
 
+
+
+**Admin Login**
+
+![Sequencediagram2](https://user-images.githubusercontent.com/50968138/61088246-c38e4100-a3ec-11e9-9597-413be88fb42d.png)
+
 ***
 
 
