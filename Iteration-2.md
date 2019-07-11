@@ -34,6 +34,15 @@ For State Diagrams, Click the link below:
 
 ## Blackbox Testing
 
+| S.No |   Test Name   |    Test Description   |   Expected Output   |   Verified By   |   Date/Time  |   Pass/Fail  |
+|------|---------------|-----------------------|---------------------|-----------------|--------------|--------------|
+|  1   | RoomReservation|Tests if all the fields are selected, when selecting confirm. This test includes the following sub tests<br><br> <ol><li>Test if all fields are selected</li><li>Checks the availability for room</li><li>Checks the availability for room for stay duration of booked room</li></ol>|<ol><li>Shows the message to enter room type, date, stay duration, meal</li><li>Display the message if room is occupied for same date</li><li>Display the message to the user if room is occupied for same date</li></ol>|Nafiza Mann| July 11, 2019/ 12:49 | <ol><li>Pass</li><li>Pass</li><li>Fail</li></ol>|
+|  2   |Banquet Reservation|<ol><li>Check Availability for banquet for date selected</li><li>Test if all the fields are selected</li></ol>|<ol><li>Display the message for already reserved</li><li>Display the message to enter the empty field(s)</li></ol>|Nafiza Mann | July 11, 2019/ 12:57 |Pass|
+|  3   |Meeting Reservation|<ol><li>Check Availability for meeting hall for date selected</li><li>Test if all the fields are selected</li></ol>|<ol><li>Display the message for already reserved</li><li>Display the message to enter the empty field(s</li></ol>|Nafiza Mann|July 11, 2019/ 13:05 |Pass|
+|  4   |Restaurant Reservation|Test if all the fields are selected|Display the message to enter the empty field(s)|Nafiza Mann|July 11, 2019/ 13:15|Pass|
+|  5   |AdminLogin|<ol><li>Test if credentials are not empty</li><li>Test if credentials are incorrect</li></ol>|Validate and Verify the credentials. If correct, login the user|Nafiza Mann| July 11, 2019/ 13:20|Pass|
+|  6   |AdminHome|Test if it links to different modules|Link the control to Reservation, Staff, and Inventory module based on selection|Nafiza Mann| July 11, 2019/ 13:25|Pass|
+|  7   |StaffCustomization|Test if it adds, remove and update the staff members correctly in database as well as in table|Correctly add, remove and update the staff data in table as well as in database|Nafiza Mann| July 11, 2019/ 13:35|Pass(but some issues with radio button selection)|
 
 
 ***
