@@ -25,10 +25,4 @@
 
 **StaffCustomization.java**
 
-![Statemachinediagram4](https://user-images.githubusercontent.com/50968138/61078699-0ee92500-a3d6-11e9-8638-92f4ae72db2e.png)
-
-
-
-
-
-![Statemachinediagram4](https://user-images.githubusercontent.com/50968138/61090163-6eedc480-a3f2-11e9-9a38-21c7fdd765f2.png)
+![Statemachinediagram4](https://user-images.githubusercontent.com/50968138/61090233-a3fa1700-a3f2-11e9-8a70-6bd71f462e06.png)
