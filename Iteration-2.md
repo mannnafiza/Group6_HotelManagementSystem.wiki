@@ -66,3 +66,29 @@ Admin can perform the following operations:
 * Delete current staff member(s).
 * Update the data of staff member(s).
 * List all staff members.
+
+
+
+
+***
+
+
+
+## CRC Cards
+
+    The Class Responsibility Collaborator Diagrams for current module are provided below: 
+
+**Admin and Staff System**
+
+
+[CRC(Admin_Staff).pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3383399/CRC.Admin_Staff.pdf)
+
+
+
+**Billing System**
+
+
+
+**Inventory System**
+
+
