@@ -10,9 +10,16 @@
 
 
 
+
+
+
 **Staff.java**
 
-![Statemachinediagram3](https://user-images.githubusercontent.com/50968138/61077297-f297b900-a3d2-11e9-8fbb-71461b28d5a1.png)
+
+![Statemachinediagram5](https://user-images.githubusercontent.com/50968138/61090104-2fbf7380-a3f2-11e9-9d8d-a2dbdc9ffc63.png)
+
+
+
 
 
 
