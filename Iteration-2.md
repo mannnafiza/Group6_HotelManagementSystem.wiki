@@ -38,6 +38,13 @@
 
 ## Risk Register
 
+| S.No |    Risk    |   Probability   |   Impact   |   Mitigate   |   Monitored   |   Assigned To   |   Monitoring   |
+|------|------------|-----------------|------------|--------------|---------------|-----------------|----------------|
+|  1   | Wamp Server goes down| 1     |no database connectivity|  |               |  team           |                |
+|  2   | Privacy Concerns |  2        | information leakage |     |               |                 |                |
+|  3   | System Configuration Varies|3| System execution problem  |               |                 |                |
+|  4   | Implementation of all use cases|1| Loose Marks | Task Scheduling|July 10, 2019| Nafiza     |   July 11, 2019|
+|  5   |
 
 ***
 
