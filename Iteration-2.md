@@ -60,7 +60,7 @@ For State Diagrams, Click the link below:
 |  4   |Restaurant<br>Reservation|Test if all the fields are selected|Display the message to enter the empty field(s)|Nafiza Mann|July 11, 2019/ 13:15|Pass|
 |  5   |Admin<br>Login|<ol><li>Test if credentials are not empty</li><li>Test if credentials are incorrect</li></ol>|Validate and Verify the credentials. If correct, login the user|Nafiza Mann| July 11, 2019/ 13:20|Pass|
 |  6   |Admin<br>Home|Test if it links to different modules|Link the control to Reservation, Staff, and Inventory module based on selection|Nafiza Mann| July 11, 2019/ 13:25|Pass|
-|  7   |Staff<br>Customization|Test if it adds, remove and update the staff members correctly in database as well as in table|Correctly add, remove and update the staff data in table as well as in database|Nafiza Mann| July 11, 2019/ 13:35|Pass(but some issues with radio button selection)|
+|  7   |Staff<br>Customization|Test if it adds, remove and update the staff members correctly in database as well as in table|Correctly add, remove and update the staff data in table as well as in database|Nafiza Mann| July 11, 2019/ 13:35|Fail|
 
 
 ***
