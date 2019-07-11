@@ -14,6 +14,9 @@ For State Diagrams, Click the link below:
 
 ## Sequence Diagrams
 
+**Reservation Module**
+
+![Sequencediagram1](https://user-images.githubusercontent.com/50968138/61087663-2088f780-a3eb-11e9-8bc5-257c02f61174.png)
 
 
 ***
