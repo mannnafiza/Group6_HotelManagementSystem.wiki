@@ -8,6 +8,10 @@
 
 
 
+**AdminHome.java**
+
+![Statemachinediagram2](https://user-images.githubusercontent.com/50968138/61077114-9339a900-a3d2-11e9-8d90-0c1c54d7b903.png)
+
 
 ***
 
