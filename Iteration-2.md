@@ -150,4 +150,5 @@ Admin can perform the following operations:
 
 ## Issues and Bugs
 
-
+1. In StaffCustomization.java, radio button selection is not captured by listener first time but works fine in updates.
+2. For RoomReservation.java, the conflict message is displayed for the date selected (if it exists) but availability condition is not working for duration for prior booked room.
