@@ -2,7 +2,9 @@
 
 ## State Machine Diagrams
 
-[[state diagrams|State Diagrams]]
+For State Diagrams, Click the link below:
+
+[[State Diagram|State Diagrams]]
 
 
 
