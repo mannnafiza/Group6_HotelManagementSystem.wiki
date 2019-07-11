@@ -25,6 +25,14 @@ For State Diagrams, Click the link below:
 
 ![Sequencediagram2](https://user-images.githubusercontent.com/50968138/61088246-c38e4100-a3ec-11e9-9597-413be88fb42d.png)
 
+
+
+
+**Staff Module**
+
+
+![Sequencediagram3](https://user-images.githubusercontent.com/50968138/61089100-efaac180-a3ee-11e9-8abd-a48d43d3482a.png)
+
 ***
 
 
