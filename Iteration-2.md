@@ -34,6 +34,26 @@ For State Diagrams, Click the link below:
 
 ## Blackbox Testing
 
+<table><b>
+<tr><td>S.no</td>
+    <td>Test Name</td>
+    <td>Test Description</td>
+    <td>Expected Output</td>
+    <td>Verified By</td>
+    <td>Date/Time</td>
+   <td>Pass/Fail</td></tr></b>
+<tr>
+<td>1</td>
+<td>RoomReservation</td>
+<td>Tests if all the fields are selected, when selecting confirm. This test includes the following sub tests<br><br> <ol><li>Test if all fields are selected</li><li>Checks the availability for room</li><li>Checks the availability for room for stay duration of booked room</li></ol></td>
+<td><ol><li>Shows the message to enter room type, date, stay duration, meal</li><li>Display the message if room is occupied for same date</li><li>Display the message to the user if room is occupied for same date</li></ol></td>
+<td>Nafiza</td>
+<td>July 11, 2019/ 12:52</td>
+<td>Pass</td>
+</tr>
+</table>
+
+
 | S.No |   Test Name   |    Test Description   |   Expected Output   |   Verified By   |   Date/Time  |   Pass/Fail   |
 |:---:|---------------|---------------------------|-------------------------|-------------------|--------------|-------------|
 |  1   | Room<br>Reservation|Tests if all the fields are selected, when selecting confirm. This test includes the following sub tests<br><br> <ol><li>Test if all fields are selected</li><li>Checks the availability for room</li><li>Checks the availability for room for stay duration of booked room</li></ol>|<ol><li>Shows the message to enter room type, date, stay duration, meal</li><li>Display the message if room is occupied for same date</li><li>Display the message to the user if room is occupied for same date</li></ol>|Nafiza Mann| July 11, 2019/ 12:49 | <ol><li>Pass</li><li>Pass</li><li>Fail</li></ol>|
