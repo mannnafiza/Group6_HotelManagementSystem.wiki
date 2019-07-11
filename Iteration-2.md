@@ -1,5 +1,31 @@
 # Iteration 2
 
+## State Machine Diagrams
+
+
+
+***
+
+
+## Sequence Diagrams
+
+
+
+***
+
+
+## Risk Register
+
+
+***
+
+
+## Blackbox Testing
+
+
+
+***
+
 ## Use Cases:
 
 **_Billing System_**
@@ -90,5 +116,17 @@ Admin can perform the following operations:
 
 
 **Inventory System**
+
+
+
+***
+
+## Metrics and Measurements
+
+
+***
+
+
+## Issues and Bugs
 
 
