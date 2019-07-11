@@ -29,3 +29,18 @@
 **_Admin System_**
 
 ![adm](https://user-images.githubusercontent.com/50968138/61073769-fb848c80-a3ca-11e9-9831-2fa5a2790690.png)
+
+
+
+
+***
+## Use Case Documentation
+
+**Billing System**
+
+
+**Staff System**
+
+**Inventory System**
+
+**Admin System**
