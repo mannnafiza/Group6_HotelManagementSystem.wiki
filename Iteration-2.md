@@ -244,3 +244,4 @@ To measure the project accuracy, we have considered
 3. If the same user makes a reservation twice for the same reservation type, billing process only includes the first entry found in the database (still working on how to resolve it).
 4. If the user proceeds after choosing cash as the payment mode, program crashes (will be worked on after iteration2).
 5. Billing produces the wrong costs in case the user requests the additional service for banquet (sometimes because of null entry in the roomservice_info table)
+6.In Room Service, radio button of  meal type  is capturing a null entry.
