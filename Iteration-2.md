@@ -102,7 +102,15 @@ For State Diagrams, Click the link below:
 ## Use Case Documentation
 
 ### Use Case 5: Billing System
-     The billing system .
+     The billing system keeps track of all the reservation related expenditures and prompts the user to pay the total amount.
+
+This module handles the following operations:
+* Displays the bill to the customer with reservation details.
+* Store the bill amounts and related details of each user into the database.
+* Displays the payment screen that enables the user to enter card details for making online payments.
+* Perform validations on the card details entered by the user.
+* Store the transaction details into the database.
+* Displays the receipt to the user after the payment is made successfully.
 
 ### Use Case 9: Staff System
      The staff system manages the data for current staff members.
