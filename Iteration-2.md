@@ -184,6 +184,7 @@ Admin can perform the following operations:
 ## Issues and Bugs
 
 1. In StaffCustomization.java, radio button selection is not captured by listener first time but works fine in updates.
-2. For RoomReservation.java, the conflict message is displayed for the date selected (if it exists) but availability condition is not working for duration for prior booked room.
+2. For RoomReservation.java, the conflict message is displayed for the date selected (if it exists) but availability condition is not working for the duration for prior booked room.
 3. If the same user makes a reservation twice for the same reservation type, billing process only includes the first entry found in the database (still working on how to resolve it).
 4. If the user proceeds after choosing cash as the payment mode, program crashes (will be worked on after iteration2).
+5. Billing produces the wrong costs in case the user requests the additional service for banquet (sometimes because of null entry in the roomservice_info table)
