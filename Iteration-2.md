@@ -203,6 +203,7 @@ Admin can perform the following operations:
 
 **Inventory System**
 
+[CRC Maker.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3385425/CRC.Maker.pdf)
 
 
 ***
