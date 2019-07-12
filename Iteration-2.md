@@ -37,6 +37,10 @@ For State Diagrams, Click the link below:
 ![_1](https://user-images.githubusercontent.com/50972639/61110932-3b845780-a43d-11e9-92d8-303306db9dcb.png)
 
 
+**Inventory**
+
+![_2](https://user-images.githubusercontent.com/50972639/61111189-ded56c80-a43d-11e9-8041-1c8c5a3f1266.png)
+
 ***
 
 ## Risk Register
