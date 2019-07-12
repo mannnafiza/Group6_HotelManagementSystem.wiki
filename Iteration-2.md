@@ -227,7 +227,10 @@ Admin can perform the following operations:
 ***
 
 ## Metrics and Measurements
-
+To measure the project progress, we have considered
+* Number of hours weekly spent on coding ( average 8 hours)
+To measure the project accuracy, we have considered
+* Number of bugs encountered ( Ratio of number of bugs encountered to the bugs resolved is 4:1
 
 ***
 
