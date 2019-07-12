@@ -14,6 +14,12 @@ For State Diagrams, Click the link below:
 
 ## Sequence Diagrams
 
+**Home(Login) Module**
+![Sequencediagramhome](https://user-images.githubusercontent.com/50970066/61112740-6f617c00-a441-11e9-93c7-3ff8104f289f.png)
+
+**Registration Module**
+![Sequencediagramregistration](https://user-images.githubusercontent.com/50970066/61112762-7ab4a780-a441-11e9-87a2-8bec1f9d3fa5.png)
+
 **Reservation Module**
 
 ![Sequencediagram1](https://user-images.githubusercontent.com/50968138/61087663-2088f780-a3eb-11e9-8bc5-257c02f61174.png)
@@ -36,6 +42,11 @@ For State Diagrams, Click the link below:
 **Room Service**
 ![_1](https://user-images.githubusercontent.com/50972639/61110932-3b845780-a43d-11e9-92d8-303306db9dcb.png)
 
+**Billing Module**
+![Sequencediagrambilling](https://user-images.githubusercontent.com/50970066/61112770-7ee0c500-a441-11e9-92a8-be6e7b2e0065.png)
+
+**Payment Module**
+![Sequencediagrampayment](https://user-images.githubusercontent.com/50970066/61112779-830ce280-a441-11e9-9ffe-82284f1be549.png)
 
 **Inventory**
 
