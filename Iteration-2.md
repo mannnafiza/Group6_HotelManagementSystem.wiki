@@ -245,3 +245,4 @@ To measure the project accuracy, we have considered
 4. If the user proceeds after choosing cash as the payment mode, program crashes (will be worked on after iteration2).
 5. Billing produces the wrong costs in case the user requests the additional service for banquet (sometimes because of null entry in the roomservice_info table)
 6.In Room Service, radio button of  meal type  is capturing a null entry.
+7. In Room Service, Radio button listener not working for meal type.
