@@ -134,8 +134,35 @@ Admin can perform the following operations:
 
 
 ### Use Case 8: Inventory System
-     The inventory system .
+The Manage Inventory module covers the process of reservation for the available facilities of the hotel.  
+This use case fulfils the following requirements of user:
 
+selecting a reservation type
+ List of Inventory
+ Add Property Inventory
+ Change Inventory
+ New Order
+
+Add Property Inventory
+Item name
+Type 
+Number of quantity
+Total price of Item
+Category 
+Unit Price
+
+Change Inventory
+Edit Inventory 
+Delete Inventory 
+
+New Order
+Item
+Unit Price
+Quantity
+Amount
+
+
+This module has basically three kinds of users: front desk (employee) and the administrator.
 
 
 ### Use Case 1: Admin System
