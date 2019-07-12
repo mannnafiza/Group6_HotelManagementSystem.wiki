@@ -60,9 +60,10 @@ For State Diagrams, Click the link below:
 |  4   |Banquet<br>Reservation|<ol><li>Check Availability for banquet for date selected</li><li>Test if all the fields are selected</li></ol>|<ol><li>Display the message for already reserved</li><li>Display the message to enter the empty field(s)</li></ol>|Nafiza Mann | July 11, 2019/ 12:57 |Pass|
 |  5   |Meeting<br>Reservation|<ol><li>Check Availability for meeting hall for date selected</li><li>Test if all the fields are selected</li></ol>|<ol><li>Display the message for already reserved</li><li>Display the message to enter the empty field(s</li></ol>|Nafiza Mann|July 11, 2019/ 13:05 |Pass|
 |  6   |Restaurant<br>Reservation|Test if all the fields are selected|Display the message to enter the empty field(s)|Nafiza Mann|July 11, 2019/ 13:15|Pass|
-|  7   |Admin<br>Login|<ol><li>Test if credentials are not empty</li><li>Test if credentials are incorrect</li></ol>|Validate and Verify the credentials. If correct, login the user|Nafiza Mann| July 11, 2019/ 13:20|Pass|
-|  8   |Admin<br>Home|Test if it links to different modules|Link the control to Reservation, Staff, and Inventory module based on selection|Nafiza Mann| July 11, 2019/ 13:25|Pass|
-|  9   |Staff<br>Customization|Test if it adds, remove and update the staff members correctly in database as well as in table|Correctly add, remove and update the staff data in table as well as in database|Nafiza Mann| July 11, 2019/ 13:35|Fail|
+|  7   |Customer<br>Receipt|<ol><li>Tests if all the entries get added to the receipt</li><li>Tests proper username and date appears on the bill</li></ol>|<ol><li>Receipt should display the proper details for each reservation type including the costs</li><li>Receipt should be empty if the user has not done any reservation yet</li></ol>|Kulbir<br>kaur| July 11, 2019/ 22:33|<ol><li>Pass</li><li>Fail</li><li>Pass</li><li>Fail</li></ol>|
+|  8   |Admin<br>Login|<ol><li>Test if credentials are not empty</li><li>Test if credentials are incorrect</li></ol>|Validate and Verify the credentials. If correct, login the user|Nafiza Mann| July 11, 2019/ 13:20|Pass|
+|  9   |Admin<br>Home|Test if it links to different modules|Link the control to Reservation, Staff, and Inventory module based on selection|Nafiza Mann| July 11, 2019/ 13:25|Pass|
+|  10   |Staff<br>Customization|Test if it adds, remove and update the staff members correctly in database as well as in table|Correctly add, remove and update the staff data in table as well as in database|Nafiza Mann| July 11, 2019/ 13:35|Fail|
 
 
 ***
