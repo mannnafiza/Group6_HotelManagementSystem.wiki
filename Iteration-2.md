@@ -160,6 +160,7 @@ Admin can perform the following operations:
 
 **Billing System**
 
+[CRC.Billing_Payment_Modules.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3384981/CRC.Billing_Payment_Modules.pdf)
 
 
 **Inventory System**
