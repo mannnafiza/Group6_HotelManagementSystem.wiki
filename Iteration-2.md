@@ -79,6 +79,12 @@ Displays error message if any of the input fields is left blank.
 Display the error message if the same username is incorrect.
 Keeps prompting the user to re-enter the inputs, untill room service is successful|Amanpreet Singh| July 11, 2019/ 20:00  | Fail |
 
+|  14  | Add Property Inventory| Tests if all required fields have been filled.
+This test includes the following sub tests<br><br> <ol><li>
+Test if any of the fields has been left empty</li><li> 
+Stores the new data entry in  propertyinventory_info table</li></ol>|<ol><li>
+Displays error message if any of the input fields is left blank</li><li>
+Keeps prompting the user to re-enter the inputs, untill Add Property Inventory is successful</li></ol>|Amanpreet Singh| July 11, 2019/ 21:33 | <ol><li>Pass</li><li>Pass</li><li>Pass</li></ol>|
 
 
 ***
