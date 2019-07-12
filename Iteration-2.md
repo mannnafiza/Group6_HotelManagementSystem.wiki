@@ -33,8 +33,11 @@ For State Diagrams, Click the link below:
 
 ![Sequencediagram3](https://user-images.githubusercontent.com/50968138/61089100-efaac180-a3ee-11e9-8abd-a48d43d3482a.png)
 
-***
+**Room Service**
+![_1](https://user-images.githubusercontent.com/50972639/61110932-3b845780-a43d-11e9-92d8-303306db9dcb.png)
 
+
+***
 
 ## Risk Register
 
