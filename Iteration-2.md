@@ -67,7 +67,14 @@ For State Diagrams, Click the link below:
 |  10   |Admin<br>Login|<ol><li>Test if credentials are not empty</li><li>Test if credentials are incorrect</li></ol>|Validate and Verify the credentials. If correct, login the user|Nafiza Mann| July 11, 2019/ 13:20|Pass|
 |  11   |Admin<br>Home|Test if it links to different modules|Link the control to Reservation, Staff, and Inventory module based on selection|Nafiza Mann| July 11, 2019/ 13:25|Pass|
 |  12   |Staff<br>Customization|Test if it adds, remove and update the staff members correctly in database as well as in table|Correctly add, remove and update the staff data in table as well as in database|Nafiza Mann| July 11, 2019/ 13:35|Fail|
-
+|  13   | Room Service| Tests for unique username ,if all required fields have been filled and if required fields are selected, when selecting proceed. 
+This test includes the following sub tests<br><br> 
+Test if any of the fields has been left empty.
+Verifies if the same username entry already exists in the database.
+Stores the new data entry in roomService_info table.
+Displays error message if any of the input fields is left blank.
+Display the error message if the same username is incorrect.
+Keeps prompting the user to re-enter the inputs, untill room service is successful|Amanpreet Singh| July 11, 2019/ 20:00  | Fail |
 
 
 ***
