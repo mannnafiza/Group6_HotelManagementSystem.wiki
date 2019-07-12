@@ -26,3 +26,13 @@
 **StaffCustomization.java**
 
 ![Statemachinediagram4](https://user-images.githubusercontent.com/50968138/61090233-a3fa1700-a3f2-11e9-8a70-6bd71f462e06.png)
+
+
+**Manage Inventory.java**
+![_4](https://user-images.githubusercontent.com/50972639/61111631-ddf10a80-a43e-11e9-8969-8eb4f56fc6dc.png)
+
+**Add Property Inventory.java/New order.java**
+![_5](https://user-images.githubusercontent.com/50972639/61111632-ddf10a80-a43e-11e9-829e-358eebe03be1.png)
+
+**Change Inventory.java**
+![_6](https://user-images.githubusercontent.com/50972639/61111630-ddf10a80-a43e-11e9-9e5c-3161e884701f.png) 
