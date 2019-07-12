@@ -67,7 +67,6 @@ For State Diagrams, Click the link below:
 |  10   |Admin<br>Login|<ol><li>Test if credentials are not empty</li><li>Test if credentials are incorrect</li></ol>|Validate and Verify the credentials. If correct, login the user|Nafiza Mann| July 11, 2019/ 13:20|Pass|
 |  11   |Admin<br>Home|Test if it links to different modules|Link the control to Reservation, Staff, and Inventory module based on selection|Nafiza Mann| July 11, 2019/ 13:25|Pass|
 |  12   |Staff<br>Customization|Test if it adds, remove and update the staff members correctly in database as well as in table|Correctly add, remove and update the staff data in table as well as in database|Nafiza Mann| July 11, 2019/ 13:35|Fail|
-
 |  16   | Change Inventory|Test if any of the fields has been left empty</li><li>Fetch data from  propertyinventory_info  table</li></ol>|<ol><li>Displays the update table after edit or delete data  </li><li>Display all orders in seperate table</li><li>|Amanpreet Singh| July 11, 2019/ 23:33 | <ol><li>Pass</li><li>Pass</li><li>Pass</li></ol>|
 
 
