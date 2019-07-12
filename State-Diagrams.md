@@ -40,6 +40,8 @@
 ![Statemachinediagramcustomerbill](https://user-images.githubusercontent.com/50970066/61116742-e569e100-a449-11e9-9b54-98461012de88.png)
 
 
+
+
 **Payment.java**
 ![Statemachinediagrampayment](https://user-images.githubusercontent.com/50970066/61116747-e8fd6800-a449-11e9-9aa6-4afcd3b02c90.png)
 
@@ -48,16 +50,24 @@
 ![Statemachinediagramtransaction](https://user-images.githubusercontent.com/50970066/61116757-ee5ab280-a449-11e9-8ea6-eee38dbf1ddc.png)
 
 
+
+
 **PaymentReceipt.java**
 ![Statemachinediagrampaymentreceipt](https://user-images.githubusercontent.com/50970066/61116765-f1ee3980-a449-11e9-801f-7268126a156a.png)
+
+
 
 
 **ManageInventory.java**
 ![_4](https://user-images.githubusercontent.com/50972639/61111631-ddf10a80-a43e-11e9-8969-8eb4f56fc6dc.png)
 
 
+
+
 **AddPropertyInventory.java/Neworder.java**
 ![_5](https://user-images.githubusercontent.com/50972639/61111632-ddf10a80-a43e-11e9-829e-358eebe03be1.png)
+
+
 
 
 **ChangeInventory.java**
