@@ -1,3 +1,19 @@
+## Review Module
+
+
+***
+
+
+## Inventory Module
+
+***
+
+
+## billing and Payment Module
+
+***
+
+
 ## Reservation Module
 ![image](https://user-images.githubusercontent.com/50968138/61663656-f1de0d00-ac85-11e9-9383-3d7c7af1dacd.png)
 
@@ -50,3 +66,17 @@
 
 
 ![image](https://user-images.githubusercontent.com/50968138/61664014-c0b20c80-ac86-11e9-99e7-5049c5110845.png)
+
+
+
+***
+
+## Room Service Module
+
+
+***
+
+
+
+
+## Login and Registration Module
