@@ -34,7 +34,7 @@
 
 
 ## User Documentation
-[user documentation](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/User-Documentation)
+[_User Documentation_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/User-Documentation)
 
 ***
 
