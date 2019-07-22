@@ -13,6 +13,36 @@
 
 ***
 
+## Admin Module
+
+
+![image](https://user-images.githubusercontent.com/50968138/61663956-a11ae400-ac86-11e9-86e3-f38c7ee9c055.png)
+
+
+
+
+![image](https://user-images.githubusercontent.com/50968138/61663979-ad06a600-ac86-11e9-8d57-6c11d456f3de.png)
+
+
+
+***
+## Staff Module
+
+
+![image](https://user-images.githubusercontent.com/50968138/61663995-b6900e00-ac86-11e9-85e6-29b0c5a88c93.png)
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/50968138/61664014-c0b20c80-ac86-11e9-99e7-5049c5110845.png)
+
+
+
+
+
+***
+
 
 ## Reservation Module
 ![image](https://user-images.githubusercontent.com/50968138/61663656-f1de0d00-ac85-11e9-9383-3d7c7af1dacd.png)
@@ -46,34 +76,6 @@
 
 
 ![image](https://user-images.githubusercontent.com/50968138/61663939-97917c00-ac86-11e9-93c0-2cfc2537906c.png)
-
-
-***
-
-## Admin Module
-
-
-![image](https://user-images.githubusercontent.com/50968138/61663956-a11ae400-ac86-11e9-86e3-f38c7ee9c055.png)
-
-
-
-
-![image](https://user-images.githubusercontent.com/50968138/61663979-ad06a600-ac86-11e9-8d57-6c11d456f3de.png)
-
-
-
-***
-## Staff Module
-
-
-![image](https://user-images.githubusercontent.com/50968138/61663995-b6900e00-ac86-11e9-85e6-29b0c5a88c93.png)
-
-
-
-
-
-![image](https://user-images.githubusercontent.com/50968138/61664014-c0b20c80-ac86-11e9-99e7-5049c5110845.png)
-
 
 
 ***
