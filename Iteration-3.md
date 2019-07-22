@@ -11,7 +11,7 @@
 
 
 ## CRC Cards
-
+[_CRC Cards_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/CRC-Cards)
 
 ***
 
