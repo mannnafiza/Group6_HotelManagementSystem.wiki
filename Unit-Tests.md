@@ -1,0 +1,31 @@
+## Staff Class
+
+![image](https://user-images.githubusercontent.com/50968138/61736798-bef65080-ad3b-11e9-92d8-05ca99b6ff0c.png)
+
+
+***
+## Banquet Class
+
+
+![image](https://user-images.githubusercontent.com/50968138/61736988-257b6e80-ad3c-11e9-8ab1-5256d324e42b.png)
+
+***
+## Room Class
+
+
+![image](https://user-images.githubusercontent.com/50968138/61737079-565ba380-ad3c-11e9-9dae-cad108391b8e.png)
+
+***
+## Restaurant Class
+
+![image](https://user-images.githubusercontent.com/50968138/61737035-42b03d00-ad3c-11e9-87a4-8bec62f89cae.png)
+
+
+***
+
+## Meeting Class
+
+
+![image](https://user-images.githubusercontent.com/50968138/61736956-109edb00-ad3c-11e9-8263-3749f4f27a29.png)
+
+***
