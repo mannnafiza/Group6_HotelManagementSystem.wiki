@@ -22,7 +22,7 @@
 ### _System Test_
 
 ### _Unit and Integration Test_
-[_Unit Tests_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/CRC-Cards)
+[_Unit Tests_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/Unit-Tests)
 
 ***
 
@@ -34,7 +34,7 @@
 
 
 ## User Documentation
-[_User Documentation_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/Unit-Tests)
+[_User Documentation_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/User-Documentation)
 
 ***
 
