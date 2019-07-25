@@ -16,7 +16,8 @@
 ## Admin Module
 
 
-![image](https://user-images.githubusercontent.com/50968138/61663956-a11ae400-ac86-11e9-86e3-f38c7ee9c055.png)
+![image](https://user-images.githubusercontent.com/50968138/61898743-dc0f5880-aece-11e9-9c5e-1d32babe7658.png)
+
 
 
 
