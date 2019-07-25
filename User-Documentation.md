@@ -71,9 +71,29 @@ Fill in the details for room.
 Press "Confirm" button to confirm the reservation.
 
 
-To calculate the bill, press the "Calculate Bill" button. I will show all the reservations and the amount of bill made by the user.
+
+**Restaurant Reservation**
+
+![image](https://user-images.githubusercontent.com/50968138/61909065-0b7d8f80-aee6-11e9-8d37-5336ca20d179.png)
+
+
+**Meeting Hall Reservation**
+
+
+![image](https://user-images.githubusercontent.com/50968138/61909238-74fd9e00-aee6-11e9-99f5-52c0332da74c.png)
+
+
+**Banquet Reservation**
+
+![image](https://user-images.githubusercontent.com/50968138/61909282-8f377c00-aee6-11e9-8fb4-15e14aa0a6c6.png)
+
+
+**To calculate the bill**
+ Press the "Calculate Bill" button. I will show all the reservations and the amount of bill made by the user.
 
 ![image](https://user-images.githubusercontent.com/50968138/61907740-f5220480-aee2-11e9-9825-cf53bd23a3b4.png)
+
+
 
 
 To pay the bill, Press "Pay Bill" button.
