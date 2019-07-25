@@ -99,7 +99,7 @@ Click on the inventory logo, to open the inventory module.
 ![image](https://user-images.githubusercontent.com/50968138/61902250-7b841980-aed6-11e9-8114-7dea32a46050.png)
 
 
-To add the new inventory, Press "Add Inventory" button and fill all the data for the inventory.
+To add the new stock for existing inventory, Press "Add Inventory" button and fill all the data for the inventory.
 
 ![image](https://user-images.githubusercontent.com/50968138/61902288-8f2f8000-aed6-11e9-9bea-73e831abe82e.png)
 
@@ -116,6 +116,25 @@ Press "Add".
 
 
 To change the existing inventory, press "Change Inventory" button and edit the data to change.
+
+![image](https://user-images.githubusercontent.com/50968138/61902862-f863c300-aed7-11e9-8ae4-6c9922d4e706.png)
+
+Press "Show Inventory"
+
+![image](https://user-images.githubusercontent.com/50968138/61902913-1a5d4580-aed8-11e9-86ef-7373011cc629.png)
+
+Select the inventory list (to be changed), all the data will be listed in the text fields.
+
+![image](https://user-images.githubusercontent.com/50968138/61902934-2812cb00-aed8-11e9-8ae3-a79058cf25d2.png)
+
+Lets, change the quantity.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61903010-57293c80-aed8-11e9-917c-3311b795d9aa.png)
+
+and Press "Edit Inventory" Button.
+
+![image](https://user-images.githubusercontent.com/50968138/61903039-6e682a00-aed8-11e9-96c5-6a26c17bac7c.png)
 
 
 To Remove the existing inventory.
