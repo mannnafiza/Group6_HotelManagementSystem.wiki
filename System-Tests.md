@@ -1,5 +1,6 @@
 ## Admin Module
 
+### Staff Module
 
 
 ![image](https://user-images.githubusercontent.com/50968138/61916391-29a2ba00-aefd-11e9-835a-c28d6146bf2d.png)
