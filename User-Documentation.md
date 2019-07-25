@@ -64,10 +64,60 @@ Fill in the details and press "Proceed Button"
 Fill in the details for room.
 
 
-![image](https://user-images.githubusercontent.com/50968138/61905120-2b5c8580-aedd-11e9-8565-5ca8dacb4336.png)
+![image](https://user-images.githubusercontent.com/50968138/61907226-e850e100-aee1-11e9-8965-fe6c07326fb8.png)
+
 
 
 Press "Confirm" button to confirm the reservation.
+
+
+To calculate the bill, press the "Calculate Bill" button. I will show all the reservations and the amount of bill made by the user.
+
+![image](https://user-images.githubusercontent.com/50968138/61907740-f5220480-aee2-11e9-9825-cf53bd23a3b4.png)
+
+
+To pay the bill, Press "Pay Bill" button.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61907805-171b8700-aee3-11e9-8b94-5a5e9fed39e9.png)
+
+
+Select the cash or card option to pay and press "Pay Now" button.
+
+![image](https://user-images.githubusercontent.com/50968138/61907906-4af6ac80-aee3-11e9-9d9a-42fe02b8f12e.png)
+
+
+User will get a receipt of payment
+
+
+![image](https://user-images.githubusercontent.com/50968138/61908140-e720b380-aee3-11e9-81ee-b75a34450ec5.png)
+
+
+User can generate a file for receipt by pressing "Save Receipt" button.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61908171-fc95dd80-aee3-11e9-9852-4a2e3260c38c.png)
+
+
+![image](https://user-images.githubusercontent.com/50968138/61908219-13d4cb00-aee4-11e9-9697-966fb094435a.png)
+
+
+**User can give the review for the hotel**
+
+Press the "Give Review" button on the screen and enter the review.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61908484-a6756a00-aee4-11e9-95ec-f2610754876c.png)
+
+
+![image](https://user-images.githubusercontent.com/50968138/61908530-bd1bc100-aee4-11e9-9574-a5ee26842639.png)
+
+
+Press the "submit" button to post the review.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61908574-d58bdb80-aee4-11e9-8fa9-99da0df91396.png)
+
 
 
 
