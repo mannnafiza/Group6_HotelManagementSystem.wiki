@@ -44,7 +44,7 @@ The admin needs to login to open its portal. To login as a admin, select the adm
 ![image](https://user-images.githubusercontent.com/50968138/61899999-84262100-aed1-11e9-806d-933df8f4d707.png)
 
 
-Once logged in, Admin has the following privileges:
+**Once logged in, Admin has the following privileges:**
 
 ![image](https://user-images.githubusercontent.com/50968138/61900156-e41cc780-aed1-11e9-86f9-cfbf786d5d47.png)
 
@@ -162,6 +162,38 @@ Press "Add Order" Button
 
 
 ![image](https://user-images.githubusercontent.com/50968138/61903442-5ba22500-aed9-11e9-8a44-7262fe24cd61.png)
+
+
+
+**Admin can generate the reports as well.**
+In the home page of Admin Module, click on the drop down menu to list the report options.
+
+![image](https://user-images.githubusercontent.com/50968138/61903977-b5efb580-aeda-11e9-9240-220f9eef8dba.png)
+
+Clicking on any of the option from the list, displays the Generate Report Button.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61904074-ed5e6200-aeda-11e9-9ae9-dfa6087d1889.png)
+
+Click on the Generate Report option, System will generate a text file for that particular data.
+
+![image](https://user-images.githubusercontent.com/50968138/61904158-1979e300-aedb-11e9-9300-b8708b0a7a9f.png)
+
+
+![image](https://user-images.githubusercontent.com/50968138/61904196-2bf41c80-aedb-11e9-802e-a8acb6fa06f1.png)
+
+
+
+**Admin can log out by pressing the "Log Out" button located at the top right corner of home page.**
+
+
+![image](https://user-images.githubusercontent.com/50968138/61904279-5c3bbb00-aedb-11e9-91af-49849cd55747.png)
+
+
+
+![image](https://user-images.githubusercontent.com/50968138/61904315-6c539a80-aedb-11e9-8d1b-b7f0f0d56e32.png)
+
+
 
 
 
