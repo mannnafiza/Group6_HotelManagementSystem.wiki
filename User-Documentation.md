@@ -32,6 +32,45 @@ The project has two Modules:
 ***
 
 ## Guest or User Module
+First the user needs to login to open the hotel portal. 
+
+![image](https://user-images.githubusercontent.com/50968138/61904542-e1bf6b00-aedb-11e9-9805-b0d0d1a5382d.png)
+
+The home page asks the user to make reservation for the displayed categories.
+
+![image](https://user-images.githubusercontent.com/50968138/61904583-fa2f8580-aedb-11e9-846e-3832a1287238.png)
+
+
+**Room Reservation**
+
+To make a room reservation, click on the room reservation icon.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61904691-2f3bd800-aedc-11e9-9efe-028cfeb3d9e1.png)
+
+
+choose the options to reserve a room. Anything mandatory left will alert the user to choose.
+
+![image](https://user-images.githubusercontent.com/50968138/61904790-66aa8480-aedc-11e9-8c35-e61c66a945a4.png)
+
+
+For any additional service, check the checkbox for additional service, the user will get the prompt for service required.
+
+![image](https://user-images.githubusercontent.com/50968138/61905076-09fb9980-aedd-11e9-80b9-0153d4ecca69.png)
+
+
+Fill in the details and press "Proceed Button"
+
+Fill in the details for room.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61905120-2b5c8580-aedd-11e9-8565-5ca8dacb4336.png)
+
+
+Press "Confirm" button to confirm the reservation.
+
+
+
 
 ***
 
