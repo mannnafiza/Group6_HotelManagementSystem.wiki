@@ -24,6 +24,8 @@
 
 ### _System Test_
 
+[_System Tests_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/System-Tests)
+
 ### _Unit and Integration Test_
 [_Unit Tests_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/Unit-Tests)
 
