@@ -8,7 +8,7 @@ Any user can run this project using the following instructions.
 
 
 
-** _Click on the Wamp Server icon_**
+**_Click on the Wamp Server icon_**
 
 
 ![image](https://user-images.githubusercontent.com/50968138/61899167-bafb3780-aecf-11e9-8564-b0a69054d2df.png)
