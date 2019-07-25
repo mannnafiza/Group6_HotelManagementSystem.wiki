@@ -187,7 +187,7 @@ Click on the Generate Report option, System will generate a text file for that p
 **Admin can log out by pressing the "Log Out" button located at the top right corner of home page.**
 
 
-![image](https://user-images.githubusercontent.com/50968138/61904279-5c3bbb00-aedb-11e9-91af-49849cd55747.png)
+![image](https://user-images.githubusercontent.com/50968138/61904362-8e4d1d00-aedb-11e9-8955-9f1fe1d6986f.png)
 
 
 
