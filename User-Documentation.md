@@ -137,7 +137,32 @@ and Press "Edit Inventory" Button.
 ![image](https://user-images.githubusercontent.com/50968138/61903039-6e682a00-aed8-11e9-96c5-6a26c17bac7c.png)
 
 
-To Remove the existing inventory.
+To Remove the existing inventory, select the one (to be deleted).
+
+
+
+![image](https://user-images.githubusercontent.com/50968138/61903130-a66f6d00-aed8-11e9-90c7-117102338ec7.png)
+
+
+Press "Delete Inventory Button".
+
+
+![image](https://user-images.githubusercontent.com/50968138/61903174-c69f2c00-aed8-11e9-8c82-c9b7bbfacda6.png)
+
+
+
+To Add a new inventory. Press "New Order" Button.
+
+Fill in the fields for new order.
+
+![image](https://user-images.githubusercontent.com/50968138/61903417-4d540900-aed9-11e9-89e2-4aa396ce3b4d.png)
+
+
+Press "Add Order" Button
+
+
+![image](https://user-images.githubusercontent.com/50968138/61903442-5ba22500-aed9-11e9-8a44-7262fe24cd61.png)
+
 
 
 
