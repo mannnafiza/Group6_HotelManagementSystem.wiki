@@ -166,6 +166,8 @@ Press "Add Order" Button
 
 
 **Admin can generate the reports as well.**
+
+
 In the home page of Admin Module, click on the drop down menu to list the report options.
 
 ![image](https://user-images.githubusercontent.com/50968138/61903977-b5efb580-aeda-11e9-9240-220f9eef8dba.png)
