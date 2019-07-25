@@ -19,6 +19,9 @@
 ## Test Screenshots
 ### _White Box Test_
 
+
+[_WhiteBox Tests_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/WhiteBox-Tests)
+
 ### _System Test_
 
 ### _Unit and Integration Test_
