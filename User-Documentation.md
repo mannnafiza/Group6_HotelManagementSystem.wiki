@@ -26,9 +26,12 @@ This shows that server is on now.
 
 As the server and the IDE is open, run the project.
 The project has two Modules:
-1. Admin Module.
-2. Guest or User Module.
+1. Guest or User Module.
+2. Admin Module.
 
+***
+
+## Guest or User Module
 
 ***
 
@@ -47,12 +50,14 @@ Once logged in, Admin has the following privileges:
 
 
 1. Reservation Module, to make any reservation.
+click on the reservation logo, to open the reservation module.
 
 ![image](https://user-images.githubusercontent.com/50968138/61900194-f8f95b00-aed1-11e9-82cb-57a15990ad03.png)
 
 
 
 2. Staff Module, to manage staff members.
+click on the staff logo, to open the staff module.
 
 ![image](https://user-images.githubusercontent.com/50968138/61900969-8be6c500-aed3-11e9-86e4-143e65943032.png)
 
@@ -89,6 +94,33 @@ To update the information of existing staff member, click on the staff member in
 
 
 3. Inventory module, to manage inventory.
+Click on the inventory logo, to open the inventory module.
+
+![image](https://user-images.githubusercontent.com/50968138/61902250-7b841980-aed6-11e9-8114-7dea32a46050.png)
+
+
+To add the new inventory, Press "Add Inventory" button and fill all the data for the inventory.
+
+![image](https://user-images.githubusercontent.com/50968138/61902288-8f2f8000-aed6-11e9-9bea-73e831abe82e.png)
+
+
+
+![image](https://user-images.githubusercontent.com/50968138/61902804-c6eaf780-aed7-11e9-8303-9f679ea2a937.png)
+
+Press "Add".
+
+
+![image](https://user-images.githubusercontent.com/50968138/61902822-d8340400-aed7-11e9-8712-e353a4a99862.png)
+
+
+
+
+To change the existing inventory, press "Change Inventory" button and edit the data to change.
+
+
+To Remove the existing inventory.
+
+
 
 
 
