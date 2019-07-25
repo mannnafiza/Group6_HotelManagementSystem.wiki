@@ -54,16 +54,38 @@ Once logged in, Admin has the following privileges:
 
 2. Staff Module, to manage staff members.
 
-![image](https://user-images.githubusercontent.com/50968138/61900260-1cbca100-aed2-11e9-99d0-69ac983edf4e.png)
+![image](https://user-images.githubusercontent.com/50968138/61900969-8be6c500-aed3-11e9-86e4-143e65943032.png)
 
 
 To Add a new staff member, enter the information of a staff member in text fields and press Add. The information will be updated in the table.
 
 
-![image](https://user-images.githubusercontent.com/50968138/61900380-5c838880-aed2-11e9-9afc-fca58687c1e4.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61900999-a15bef00-aed3-11e9-873b-73c5777a4786.png)
 
 
-![image](https://user-images.githubusercontent.com/50968138/61900429-6f965880-aed2-11e9-8d26-3f2db8dc1e6b.png)
+![image](https://user-images.githubusercontent.com/50968138/61901019-ac168400-aed3-11e9-95a5-52b57caa7feb.png)
+
+
+
+To Delete an existing staff member, click on the staff member in the table. The staff member data will be listed in text fields, and press the Remove button.
+
+![image](https://user-images.githubusercontent.com/50968138/61901037-ba64a000-aed3-11e9-8110-772bd83dba69.png)
+
+
+
+![image](https://user-images.githubusercontent.com/50968138/61901056-c6e8f880-aed3-11e9-9deb-59aa32694484.png)
+
+
+
+To update the information of existing staff member, click on the staff member in the table. The staff member's data will be listed in text fields, change the information and press Update.
+
+
+![image](https://user-images.githubusercontent.com/50968138/61901162-00b9ff00-aed4-11e9-865d-a7b57b493f98.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61901204-192a1980-aed4-11e9-8724-bf447d3388fe.png)
+
+
 
 
 3. Inventory module, to manage inventory.
