@@ -74,13 +74,71 @@ This module has basically three kinds of users: customer, front desk (employee) 
 
 ### Use Case 5: Billing Module
 
+The billing system keeps track of all the reservation related expenditures and prompts the user to pay the total amount.
+This module handles the following operations:
+
+* Displays the bill to the customer with reservation details.
+
+* Store the bill amounts and related details of each user into the database.
+
+* Displays the payment screen that enables the user to enter card details for making online payments.
+
+* Perform validations on the card details entered by the user.
+
+* Store the transaction details into the database.
+
+* Displays the receipt to the user after the payment is made successfully.
+
 ### Use Case 6: Report Module
 
 ### Use Case 7: Room Service Module
 
+The Room Service Module covers the process of the available room service facilities at the hotel.
+This use case fulfils the following requirements of the user:
+
+<ul>
+<li>user information
+<ul><li>user name</li></ul>
+</li>
+<li>Choose Service type
+<ul><li>Choose Meal</li><li>Housekeeping</li></ul>
+</li>
+<li>When service requires
+<ul><li>Time (Minutes)</li></ul>
+</li>
+</ul>
+
+This module has basically two kinds of users: customer, front desk.
+
 ### Use Case 8: Inventory Module
 
+The Manage Inventory module covers the process of reservation for the available facilities of the hotel.
+This use case fulfils the following requirements of user:
+
+* selecting a reservation type List of Inventory Add Property Inventory Change Inventory New Order
+
+* Add Property Inventory Item name Type Number of quantity Total price of Item Category Unit Price
+
+* Change Inventory Edit Inventory Delete Inventory
+
+* New Order Item Unit Price Quantity Amount
+
+This module has basically three kinds of users: front desk (employee) and the administrator.
+
 ### Use Case 9: Staff Module
+
+The staff system manages the data for current staff members.
+
+Admin can perform the following operations:
+
+* Add new staff member(s).
+
+* Delete current staff member(s).
+
+* Update the data of staff member(s).
+
+* List all staff members.
+
 ***
 
 
