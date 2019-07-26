@@ -3,21 +3,22 @@
 ## Billing and Payment Module
 
 
-![image](https://user-images.githubusercontent.com/50968138/61965145-65cd2d80-af84-11e9-8fb5-4237e9d7b345.png)
 
-![image](https://user-images.githubusercontent.com/50968138/61965170-7382b300-af84-11e9-9484-f4b4bc69e82e.png)
+![image](https://user-images.githubusercontent.com/50968138/61965407-fad02680-af84-11e9-86fe-28362f76715c.png)
 
-![image](https://user-images.githubusercontent.com/50968138/61965181-7b425780-af84-11e9-8085-248d3ca38ee1.png)
+![image](https://user-images.githubusercontent.com/50968138/61965468-23582080-af85-11e9-8b61-04cf57842848.png)
 
-![image](https://user-images.githubusercontent.com/50968138/61965207-885f4680-af84-11e9-9dd5-235d70d04312.png)
+![image](https://user-images.githubusercontent.com/50968138/61965496-32d76980-af85-11e9-8713-df651a07ead7.png)
 
-![image](https://user-images.githubusercontent.com/50968138/61965241-990fbc80-af84-11e9-9208-3a48684cef3b.png)
+![image](https://user-images.githubusercontent.com/50968138/61965577-62867180-af85-11e9-91cb-b11a0356691e.png)
 
-![image](https://user-images.githubusercontent.com/50968138/61965261-a3ca5180-af84-11e9-9586-d3e0830fa3f0.png)
+![image](https://user-images.githubusercontent.com/50968138/61965654-8cd82f00-af85-11e9-89f3-4f40ffc39140.png)
 
-![image](https://user-images.githubusercontent.com/50968138/61965282-aaf15f80-af84-11e9-8e13-7a574192e1c6.png)
+![image](https://user-images.githubusercontent.com/50968138/61965690-a37e8600-af85-11e9-866d-85bfa799193d.png)
 
-![image](https://user-images.githubusercontent.com/50968138/61965300-b5135e00-af84-11e9-937b-ec3eaa3f7567.png)
+![image](https://user-images.githubusercontent.com/50968138/61965694-ac6f5780-af85-11e9-8d7b-57555dfc0a0e.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61965732-ca3cbc80-af85-11e9-9362-9b164cf14be2.png)
 
 
 
