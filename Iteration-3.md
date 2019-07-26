@@ -6,6 +6,10 @@
 
 ## Use Case Documentation
 
+###Use Cases
+
+[_Use Cases_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/Use-Cases)
+
 ### Use Case 1: Admin Module
 
  The admin system manages all the operations in the hotel.
