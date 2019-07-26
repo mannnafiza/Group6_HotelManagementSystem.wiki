@@ -57,11 +57,11 @@
 
 **Primary Actor**: Guest or User
 
-**Goal in context**: To make reservations in the hotel.
+**Goal in context**: To enter the portal of the hotel.
 
 **Preconditions**: System has been programmed to valid username and password credentials.
 
-**Trigger**: The user makes reservations, pays bill and can give reviews.
+**Trigger**: The user enters the home page by login successfully.
 
 
 **Scenario**: The _login module_ involves taking input from the user and verifying it from the hotel's database.
@@ -102,11 +102,19 @@ This use case performs the following tasks:
 **Exceptions**: 
 * No forgot password scenario implemented.
 
-* User can make multiple reservations for same room on different date (even though stay duration may conflict).
 
 ### Use Case 3: Review Module
 
-This module is responsible for storing the reviews of guests in a text file.
+**Primary Actor**: Guest or User
+
+**Goal in context**: To provide reviews for the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials.
+
+**Trigger**: The user clicks the give review button on home screen.
+
+
+**Scenario**: This module is responsible for storing the reviews of guests in a text file.
 
 * Guests can simply login into their account and give reviews.
 
@@ -114,9 +122,23 @@ This module is responsible for storing the reviews of guests in a text file.
 
 * Admin can generate a report of reviews.
 
+**Exceptions**:
+* No Review Filter.
+
+* Other user's reviews can have impact on current user's review.
+
 ### Use Case 4: Reservation Module
 
-The Reservation module covers the process of reservation for the available facilities of the hotel.  
+**Primary Actor**: Guest or User
+
+**Goal in context**: To make reservations in the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials.
+
+**Trigger**: The user clicks the specific logo for reservation type on home screen.
+
+
+**Scenario**: The Reservation module covers the process of reservation for the available facilities of the hotel.  
 This use case fulfils the following requirements of user:
 <ul>
 <li>selecting a reservation type
@@ -142,9 +164,24 @@ This use case fulfils the following requirements of user:
 
 This module has basically three kinds of users: customer, front desk (employee) and the administrator.
 
+**Exceptions**:
+
+* User can make multiple reservations for same room on different date (even though stay duration may conflict).
+
+
 ### Use Case 5: Billing Module
 
-The billing system keeps track of all the reservation related expenditures and prompts the user to pay the total amount.
+
+**Primary Actor**: Guest or User
+
+**Goal in context**: To pay the bill for reservations in the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials and user must have a reservation.
+
+**Trigger**: The user clicks the calculate bill on reservation screen.
+
+
+**Scenario**: The billing system keeps track of all the reservation related expenditures and prompts the user to pay the total amount.
 This module handles the following operations:
 
 * Displays the bill to the customer with reservation details.
@@ -159,9 +196,23 @@ This module handles the following operations:
 
 * Displays the receipt to the user after the payment is made successfully.
 
+**Exceptions**:
+* If user does not pay the bill, there is not any necessary action for reserved data.
+
+
+
 ### Use Case 6: Report Module
 
-This report is responsible for generating reports for different activities in the hotel.
+**Primary Actor**: Admin
+
+**Goal in context**: To generate the report of various activities in the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials.
+
+**Trigger**: The admin choose specific option to generate report and click Generate Report button on Home screen.
+
+
+**Scenario**: This report is responsible for generating reports for different activities in the hotel.
 Reports can be generated for:
 
 * all the transactions 
@@ -172,10 +223,21 @@ Reports can be generated for:
 
 * all the reviews provided by guests
 
+**Exceptions**:
+* No data security.
 
 ### Use Case 7: Room Service Module
 
-The Room Service Module covers the process of the available room service facilities at the hotel.
+**Primary Actor**: Guest or User
+
+**Goal in context**: To add some additional service along with reservation in the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials and user must have a reservation.
+
+**Trigger**: The user checks the additional service checkbox on reservation screen.
+
+
+**Scenario**: The Room Service Module covers the process of the available room service facilities at the hotel.
 This use case fulfils the following requirements of the user:
 
 <ul>
@@ -192,9 +254,21 @@ This use case fulfils the following requirements of the user:
 
 This module has basically two kinds of users: customer, front desk.
 
+**Exceptions**:
+* if user cancels, not a proper management of room service data.
+
 ### Use Case 8: Inventory Module
 
-The Manage Inventory module covers the process of reservation for the available facilities of the hotel.
+**Primary Actor**: Admin
+
+**Goal in context**: To manage inventory in the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials.
+
+**Trigger**: The admin can click on the inventory logo on home screen.
+
+
+**Scenario**: The Manage Inventory module covers the process of reservation for the available facilities of the hotel.
 This use case fulfils the following requirements of user:
 
 * selecting a reservation type List of Inventory Add Property Inventory Change Inventory New Order
@@ -207,9 +281,21 @@ This use case fulfils the following requirements of user:
 
 This module has basically three kinds of users: front desk (employee) and the administrator.
 
+**Exceptions**:
+* New orders are not considered to be in property inventory for future.
+
 ### Use Case 9: Staff Module
 
-The staff system manages the data for current staff members.
+**Primary Actor**: Admin
+
+**Goal in context**: To manage staff in the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials.
+
+**Trigger**: The admin can click on the staff logo on home screen.
+
+
+**Scenario**: The staff system manages the data for current staff members.
 
 Admin can perform the following operations:
 
@@ -222,6 +308,8 @@ Admin can perform the following operations:
 * List all staff members.
 
 Along with adding a new staff member, it enter the data as new user as well.
+
+
 
 ***
 
@@ -273,3 +361,4 @@ Along with adding a new staff member, it enter the data as new user as well.
 | 6. StaffDAO, radio listener is not working properly.| Resolved|
 | 7. Staff Discount is not applied on total bill amount.| Resolved| 
 | 8. RoomService, does not set the correct value for meal type.| Resolved|
+| 9. If user does not pay the bill, there is not any necessary action for reserved data.|Pending|
