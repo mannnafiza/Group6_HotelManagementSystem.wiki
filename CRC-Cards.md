@@ -1,16 +1,3 @@
-## Review Module
-
-![ReviewGUI](https://user-images.githubusercontent.com/50972639/61933654-3f36d480-af3b-11e9-831a-c657b1b9b50a.PNG)
-![Review](https://user-images.githubusercontent.com/50972639/61933658-42ca5b80-af3b-11e9-9174-a2c33de486de.PNG)
-
-
-
-## Inventory Module
-
-
-![ManageInventory](https://user-images.githubusercontent.com/50972639/61933803-95a41300-af3b-11e9-961b-24740bfbbb34.PNG)
-![AddProperty](https://user-images.githubusercontent.com/50972639/61933816-9ccb2100-af3b-11e9-80af-5a4355b21b42.PNG)
-![OrderInventory](https://user-images.githubusercontent.com/50972639/61933821-9fc61180-af3b-11e9-9024-b86adc5ebb5a.PNG)
 
 
 ## Billing and Payment Module
@@ -101,13 +88,7 @@
 
 ***
 
-## Room Service Module
 
-
-
-
-![RoomService](https://user-images.githubusercontent.com/50972639/61933560-039c0a80-af3b-11e9-9bbb-9c09f5168a51.PNG)
-***
 
 
 
@@ -128,4 +109,26 @@
 
 ![image](https://user-images.githubusercontent.com/50970066/61936763-372e6300-af42-11e9-99d3-c40080005fca.png)
 
+***
+## Review Module
 
+![ReviewGUI](https://user-images.githubusercontent.com/50972639/61933654-3f36d480-af3b-11e9-831a-c657b1b9b50a.PNG)
+![Review](https://user-images.githubusercontent.com/50972639/61933658-42ca5b80-af3b-11e9-9174-a2c33de486de.PNG)
+
+***
+
+## Inventory Module
+
+
+![ManageInventory](https://user-images.githubusercontent.com/50972639/61933803-95a41300-af3b-11e9-961b-24740bfbbb34.PNG)
+![AddProperty](https://user-images.githubusercontent.com/50972639/61933816-9ccb2100-af3b-11e9-80af-5a4355b21b42.PNG)
+![OrderInventory](https://user-images.githubusercontent.com/50972639/61933821-9fc61180-af3b-11e9-9024-b86adc5ebb5a.PNG)
+
+***
+## Room Service Module
+
+
+
+
+![RoomService](https://user-images.githubusercontent.com/50972639/61933560-039c0a80-af3b-11e9-9bbb-9c09f5168a51.PNG)
+***
