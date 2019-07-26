@@ -91,4 +91,23 @@
 
 ## Login and Registration Module
 
-[CRC.Login_Registration_Module.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434552/CRC.Login_Registration_Module.pdf)
+[CRC_Home.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434606/CRC_Home.pdf)
+
+
+[CRC_HomeDAO.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434607/CRC_HomeDAO.pdf)
+
+
+[CRC_Registration.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434608/CRC_Registration.pdf)
+
+
+[CRC_RegistrationDAO.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434610/CRC_RegistrationDAO.pdf)
+
+
+[CRC_Validate.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434612/CRC_Validate.pdf)
+
+
+[CRC_Authenticate.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434613/CRC_Authenticate.pdf)
+
+
+[CRC_DBHelper.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434614/CRC_DBHelper.pdf)
+
