@@ -240,3 +240,7 @@ Resolved |
 | 2. StaffDAO is not creating data for new user.     | Resolved      | 
 | 3. RoomService still accepts null values | Pending     | 
 | 4. Password gets stored in database as plain text.| Resolved|
+| 5. Availability check for reservation is not working according to stay duration| Pending| 
+| 6. StaffDAO, radio listener is not working properly.| Resolved|
+| 7. Staff Discount is not applied on total bill amount.| Resolved| 
+| 8. RoomService, does not set the correct value for meal type.| Resolved|
