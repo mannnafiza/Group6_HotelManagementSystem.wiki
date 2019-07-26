@@ -342,7 +342,7 @@ Along with adding a new staff member, it enter the data as new user as well.
 [_System Tests_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/System-Tests)
 
 ### _Unit and Integration Test_
-[_Unit Tests_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/Unit-Tests)
+[_Unit Tests_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/Unit-and-Integration-Tests)
 
 ***
 
