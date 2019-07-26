@@ -5,4 +5,4 @@
 
 ## Spinner Test
 
-![image](https://user-images.githubusercontent.com/50968138/61968542-28b96900-af8d-11e9-870f-cb84f1351795.png)
+![image](https://user-images.githubusercontent.com/50968138/61969059-72ef1a00-af8e-11e9-80ee-0e13a2c6e5b1.png)
