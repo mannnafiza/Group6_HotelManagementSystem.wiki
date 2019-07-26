@@ -47,5 +47,13 @@
 
 ***
 
+## Inventory Class
+
+![image](https://user-images.githubusercontent.com/50968138/61929040-34764280-af2f-11e9-9670-3eb508a53076.png)
+
+
+![image](https://user-images.githubusercontent.com/50968138/61929055-435cf500-af2f-11e9-8d98-7dcd9f8a95fe.png)
+
+***
 
 # Integration Tests
