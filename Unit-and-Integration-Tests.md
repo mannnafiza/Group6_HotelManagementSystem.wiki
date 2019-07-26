@@ -76,3 +76,20 @@
 ***
 
 # Integration Tests
+## Login Module
+
+![IntegrationTestHome](https://user-images.githubusercontent.com/50970066/61930166-d7c85700-af31-11e9-9461-ff795de86572.PNG)
+
+![IntegrationTestHome2](https://user-images.githubusercontent.com/50970066/61930168-da2ab100-af31-11e9-9ba7-11df85c8ba48.PNG)
+
+## Registration Module
+
+![IntegrationTestRegistration](https://user-images.githubusercontent.com/50970066/61930176-e0b92880-af31-11e9-9bb8-71d3e9d3b89c.PNG)
+
+## Billing Module
+
+![IntegrationTestEmployeeDiscount](https://user-images.githubusercontent.com/50970066/61930217-fb8b9d00-af31-11e9-91b9-82b0f2a4d1fb.PNG)
+
+## Payment Module
+
+![IntegrationTestPayment](https://user-images.githubusercontent.com/50970066/61930200-f29acb80-af31-11e9-8062-d652577e3692.PNG)
