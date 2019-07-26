@@ -349,6 +349,13 @@ Along with adding a new staff member, it enter the data as new user as well.
 
 ## Security Risk Analysis
 
+_Likelihood Scale: 1 (less likely) ---- 5 (high likely)_
+
+_Severity Scale: 1(less severe) ----- 5 (very severe)_
+
+|Assets|Identify Threats|document|Likelihood|Severity|
+|------|----------------|--------|-----------|-------|
+|1. User Passwords stored in database.<br/> Admin has full access.|Decryption Algorithm used in Home Class might<br/> makes the system compromise.|The method containing Decryption Algorithm should<br/> be accessed by any user, not even admin | 1|5|
 
 ***
 
