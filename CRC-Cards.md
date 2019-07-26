@@ -15,6 +15,22 @@
 
 ## Billing and Payment Module
 
+![image](https://user-images.githubusercontent.com/50970066/61933991-1f53e080-af3c-11e9-99c2-6e7d54840b11.png)
+
+![image](https://user-images.githubusercontent.com/50970066/61934533-68f0fb00-af3d-11e9-9ca5-16417a86fe1a.png)
+
+![image](https://user-images.githubusercontent.com/50970066/61934872-27148480-af3e-11e9-8010-aefe0e9fd8a2.png)
+
+![image](https://user-images.githubusercontent.com/50970066/61935378-3a741f80-af3f-11e9-8115-8a22e999508b.png)
+
+![image](https://user-images.githubusercontent.com/50970066/61935813-1f55df80-af40-11e9-90e1-ba981043a0de.png)
+
+![image](https://user-images.githubusercontent.com/50970066/61935844-31d01900-af40-11e9-86fc-867f8163f1e8.png)
+
+![image](https://user-images.githubusercontent.com/50970066/61936261-321ce400-af41-11e9-9d19-0d59adc37d7b.png)
+
+![image](https://user-images.githubusercontent.com/50970066/61936541-d0a94500-af41-11e9-9fe1-b9dd4800c3f9.png)
+
 ***
 
 ## Admin Module
