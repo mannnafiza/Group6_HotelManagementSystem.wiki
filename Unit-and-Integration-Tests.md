@@ -1,4 +1,10 @@
 # Unit Tests
+## UserInfo Class
+
+## BillingData Class
+
+## Transaction Class
+
 ## Staff Class
 
 ![image](https://user-images.githubusercontent.com/50968138/61736798-bef65080-ad3b-11e9-92d8-05ca99b6ff0c.png)
