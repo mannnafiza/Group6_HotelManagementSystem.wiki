@@ -95,19 +95,21 @@
 
 ## Login and Registration Module
 
-![image](https://user-images.githubusercontent.com/50970066/61936939-97bda000-af42-11e9-9734-7daa2077e3d7.png)
+![image](https://user-images.githubusercontent.com/50968138/61964834-b7c18380-af83-11e9-898c-cf0599079fbb.png)
 
-![image](https://user-images.githubusercontent.com/50970066/61936958-a310cb80-af42-11e9-901c-5591d9ac7b37.png)
+![image](https://user-images.githubusercontent.com/50968138/61964907-e2abd780-af83-11e9-95b5-a0026e111737.png)
 
-![image](https://user-images.githubusercontent.com/50970066/61936970-ac019d00-af42-11e9-8562-ed383c329f65.png)
+![image](https://user-images.githubusercontent.com/50968138/61964946-ef303000-af83-11e9-8fba-98aed99948c0.png)
 
-![image](https://user-images.githubusercontent.com/50970066/61936985-b754c880-af42-11e9-90a7-60594af3b2c4.png)
+![image](https://user-images.githubusercontent.com/50968138/61964966-f6efd480-af83-11e9-88bc-6c6fc9cb346c.png)
 
-![image](https://user-images.githubusercontent.com/50970066/61937012-c176c700-af42-11e9-890b-0360ae1c19b7.png)
+![image](https://user-images.githubusercontent.com/50968138/61964984-07a04a80-af84-11e9-91a1-76fbf15baa94.png)
 
-![image](https://user-images.githubusercontent.com/50970066/61937027-cb98c580-af42-11e9-8a62-2947e9f58a31.png)
+![image](https://user-images.githubusercontent.com/50968138/61964995-0f5fef00-af84-11e9-951f-a6a1e77800d3.png)
 
-![image](https://user-images.githubusercontent.com/50970066/61936763-372e6300-af42-11e9-99d3-c40080005fca.png)
+![image](https://user-images.githubusercontent.com/50968138/61965034-243c8280-af84-11e9-9106-b54f475b325d.png)
+
+
 
 ***
 ## Review Module
