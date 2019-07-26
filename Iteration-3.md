@@ -12,9 +12,18 @@
 
 ### Use Case 1: Admin Module
 
- The admin system manages all the operations in the hotel.
 
-Admin can perform the following operations:
+**Primary Actor**: Admin
+
+**Goal in context**: To manages all the operations in the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials.
+
+**Trigger**: The admin makes reservations, manages staff and inventory.
+
+
+**Scenario**: Admin can perform the following operations
+
 
 * Make reservations.
 
@@ -39,8 +48,23 @@ Admin can perform the following operations:
 <li>Reviews</li>
 </ul></li></ul>
 
+**Exceptions**: 
+* Password Reset can be done by Admin.
+
+* If admin credentials are not secure, whole system can be compromised.
+
 ### Use Case 2: Login and Registration Module  
-The _login module_ involves taking input from the user and verifying it from the hotel's database.
+
+**Primary Actor**: Guest or User
+
+**Goal in context**: To make reservations in the hotel.
+
+**Preconditions**: System has been programmed to valid username and password credentials.
+
+**Trigger**: The user makes reservations, pays bill and can give reviews.
+
+
+**Scenario**: The _login module_ involves taking input from the user and verifying it from the hotel's database.
 This use case performs the following tasks:
 
 Prompts the user to fill the login credentials
@@ -73,6 +97,12 @@ This use case performs the following tasks:
 * Takes the user to home(login) screen upon successful login
 
 * The Home(Login) and Registration modules make use of Validate, Authenticate and DBHelper class to perform its operations.
+
+
+**Exceptions**: 
+* No forgot password scenario implemented.
+
+* User can make multiple reservations for same room on different date (even though stay duration may conflict).
 
 ### Use Case 3: Review Module
 
