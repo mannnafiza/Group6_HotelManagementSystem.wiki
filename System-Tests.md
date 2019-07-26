@@ -33,11 +33,16 @@
 ## User Module
 
 ### Registration_Login Testing
-![Registration_Login_Test](https://user-images.githubusercontent.com/50970066/61953348-0282d180-af6b-11e9-9e33-42a2a725352f.PNG)
+![Registration_Login_Test](https://user-images.githubusercontent.com/50970066/61953851-4cb88280-af6c-11e9-8801-98420fb65f00.PNG)
 
 ### Reservation_Billing_Payment testing
-![userModuleTest](https://user-images.githubusercontent.com/50970066/61953359-0878b280-af6b-11e9-9e17-a377a37ba362.PNG)
+![userModuleTest](https://user-images.githubusercontent.com/50970066/61953855-4e824600-af6c-11e9-96b6-15deb02a5aaf.PNG)
 
+
+
+
+
+#Needs to be deleted, left for you incase u dnt hv backup
 ![image](https://user-images.githubusercontent.com/50968138/61927035-03deda80-af28-11e9-9d98-358f8a8eb479.png)
 
 
