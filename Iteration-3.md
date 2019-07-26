@@ -1,5 +1,16 @@
 ## Metrics and Measurements
 
+| Metric | Count or Value|
+|--------|:---------------:|
+|1. No. of Errors Uncovered|6|
+|2. Defect Removed|5|
+|3. Defect Removal Efficiency(Probably)|0.5|
+|4. Reusable Components(classes)|3|
+| 5. Resources Measure (people/tools)| 3/5 |
+|6. Scheduled vs Actual Milestone dates|on time|
+|7. Number of use cases implemented|9|
+|8. Number of support classes|3|
+
 
 ***
 
