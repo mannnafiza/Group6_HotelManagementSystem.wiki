@@ -358,6 +358,7 @@ _Severity Scale: 1(less severe) ----- 5 (very severe)_
 |1. User Passwords stored in database.<br/> Admin has full access.|Decryption Algorithm used in Home Class might<br/> makes the system compromise.|The method containing Decryption Algorithm should<br/> be accessed by any user, not even admin | 1|5|
 |2. User's card details used for payment stored in database.|Admin has access to all the user's billing data and to reservation module.|These details must be encrypted| 3|5|
 |3. Report Generation can badly violate the privacy of the hotel and the users.|Admin can generate reports for all the transactions and reservation.|These reports should saved in safe environment and must not be edited.|2|4|
+|4. Password resetting is done by admin.|The admin resets, and has access to new password as well.|The forgot password technique must be implemented.|3|2|
 
 ***
 
