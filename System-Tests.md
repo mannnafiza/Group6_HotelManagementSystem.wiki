@@ -3,7 +3,7 @@
 ### Staff Module
 
 
-![image](https://user-images.githubusercontent.com/50968138/61916391-29a2ba00-aefd-11e9-835a-c28d6146bf2d.png)
+![image](https://user-images.githubusercontent.com/50968138/61919331-00d4f180-af0a-11e9-8ed8-b3dade2ac0a8.png)
 
 ![image](https://user-images.githubusercontent.com/50968138/61916404-3a533000-aefd-11e9-8be7-8d074c247cfd.png)
 
@@ -17,7 +17,8 @@
 
 
 
-![image](https://user-images.githubusercontent.com/50968138/61918688-198fd800-af07-11e9-912b-27e322667aab.png)
+![image](https://user-images.githubusercontent.com/50968138/61919354-1ba76600-af0a-11e9-95ee-6d1f6f61d02b.png)
+
 
 ![image](https://user-images.githubusercontent.com/50968138/61918713-32988900-af07-11e9-834e-ccfdae9cac08.png)
 
