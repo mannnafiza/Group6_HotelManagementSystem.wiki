@@ -90,3 +90,5 @@
 
 
 ## Login and Registration Module
+
+[CRC.Login_Registration_Module.pdf](https://github.com/mannnafiza/Group6_HotelManagementSystem/files/3434552/CRC.Login_Registration_Module.pdf)
