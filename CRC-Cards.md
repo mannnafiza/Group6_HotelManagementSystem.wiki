@@ -1,29 +1,5 @@
 
 
-## Billing and Payment Module
-
-
-
-![image](https://user-images.githubusercontent.com/50968138/61965407-fad02680-af84-11e9-86fe-28362f76715c.png)
-
-![image](https://user-images.githubusercontent.com/50968138/61965468-23582080-af85-11e9-8b61-04cf57842848.png)
-
-![image](https://user-images.githubusercontent.com/50968138/61965496-32d76980-af85-11e9-8713-df651a07ead7.png)
-
-![image](https://user-images.githubusercontent.com/50968138/61965577-62867180-af85-11e9-91cb-b11a0356691e.png)
-
-![image](https://user-images.githubusercontent.com/50968138/61965654-8cd82f00-af85-11e9-89f3-4f40ffc39140.png)
-
-![image](https://user-images.githubusercontent.com/50968138/61965690-a37e8600-af85-11e9-866d-85bfa799193d.png)
-
-![image](https://user-images.githubusercontent.com/50968138/61965694-ac6f5780-af85-11e9-8d7b-57555dfc0a0e.png)
-
-![image](https://user-images.githubusercontent.com/50968138/61965732-ca3cbc80-af85-11e9-9362-9b164cf14be2.png)
-
-
-
-***
-
 ## Admin Module
 
 
@@ -112,6 +88,31 @@
 ![image](https://user-images.githubusercontent.com/50968138/61964995-0f5fef00-af84-11e9-951f-a6a1e77800d3.png)
 
 ![image](https://user-images.githubusercontent.com/50968138/61965034-243c8280-af84-11e9-9106-b54f475b325d.png)
+
+***
+
+
+
+## Billing and Payment Module
+
+
+
+![image](https://user-images.githubusercontent.com/50968138/61965407-fad02680-af84-11e9-86fe-28362f76715c.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61965468-23582080-af85-11e9-8b61-04cf57842848.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61965496-32d76980-af85-11e9-8713-df651a07ead7.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61965577-62867180-af85-11e9-91cb-b11a0356691e.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61965654-8cd82f00-af85-11e9-89f3-4f40ffc39140.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61965690-a37e8600-af85-11e9-866d-85bfa799193d.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61965694-ac6f5780-af85-11e9-8d7b-57555dfc0a0e.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61965732-ca3cbc80-af85-11e9-9362-9b164cf14be2.png)
+
 
 
 
