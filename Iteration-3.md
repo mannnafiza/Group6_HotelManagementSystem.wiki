@@ -28,6 +28,13 @@ Admin can perform the following operations:
 
 * List all staff members.
 
+<ul><li> Generate Reports for:
+<ul><li>Reservations</li>
+<li>Transactions</li>
+<li>Inventory</li>
+<li>Reviews</li>
+</ul></li></ul>
+
 ### Use Case 2: Login and Registration Module  
 The _login module_ involves taking input from the user and verifying it from the hotel's database.
 This use case performs the following tasks:
@@ -65,6 +72,14 @@ This use case performs the following tasks:
 
 ### Use Case 3: Review Module
 
+This module is responsible for storing the reviews of guests in a text file.
+
+* Guests can simply login into their account and give reviews.
+
+* Guests can see the reviews for hotel as well.
+
+* Admin can generate a report of reviews.
+
 ### Use Case 4: Reservation Module
 
 The Reservation module covers the process of reservation for the available facilities of the hotel.  
@@ -87,6 +102,7 @@ This use case fulfils the following requirements of user:
 <li>Choose Meal Inclusive/Exclusive</li>
 <li>Choose Meal Type Veg/Non-Veg (in case of a restaurant)</li>
 <li>Choose Additional Services</li>
+<li>Checking Availability for choosen date</li>
 </ul>
 
 
@@ -110,6 +126,18 @@ This module handles the following operations:
 * Displays the receipt to the user after the payment is made successfully.
 
 ### Use Case 6: Report Module
+
+This report is responsible for generating reports for different activities in the hotel.
+Reports can be generated for:
+
+* all the transactions 
+
+* all the inventory data
+
+* all the reservation data
+
+* all the reviews provided by guests
+
 
 ### Use Case 7: Room Service Module
 
@@ -158,6 +186,8 @@ Admin can perform the following operations:
 * Update the data of staff member(s).
 
 * List all staff members.
+
+Along with adding a new staff member, it enter the data as new user as well.
 
 ***
 
