@@ -130,5 +130,4 @@
 
 ![image](https://user-images.githubusercontent.com/50970066/61936763-372e6300-af42-11e9-99d3-c40080005fca.png)
 
-![image](https://user-images.githubusercontent.com/50970066/61933170-0ea26b00-af3a-11e9-897c-93c2f25c91c9.png)
 
