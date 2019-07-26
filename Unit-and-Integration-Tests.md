@@ -7,6 +7,8 @@
 
 ## Transaction Class
 
+![UnitTestTransaction](https://user-images.githubusercontent.com/50970066/61928612-dbf27580-af2d-11e9-9af7-62cf694d268d.PNG)
+
 ## Staff Class
 
 ![image](https://user-images.githubusercontent.com/50968138/61736798-bef65080-ad3b-11e9-92d8-05ca99b6ff0c.png)
