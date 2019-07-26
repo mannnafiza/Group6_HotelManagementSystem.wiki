@@ -8,6 +8,26 @@
 
 ### Use Case 1: Admin Module
 
+ The admin system manages all the operations in the hotel.
+
+Admin can perform the following operations:
+
+* Make reservations.
+
+* Add new Inventory.
+
+* Place New Orders.
+
+* Update the Inventory.
+
+* Add new staff member(s).
+
+* Delete current staff member(s).
+
+* Update the data of staff member(s).
+
+* List all staff members.
+
 ### Use Case 2: Login and Registration Module  
 The _login module_ involves taking input from the user and verifying it from the hotel's database.
 This use case performs the following tasks:
