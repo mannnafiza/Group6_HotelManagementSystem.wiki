@@ -232,3 +232,8 @@ Along with adding a new staff member, it enter the data as new user as well.
 
 ## Bugs
 
+1. Proceed Button for Additional Service is inserting the data without reservation confirmation --> Resolved.
+2. StaffDAO is not creating data for new user --> Resolved.
+3. RoomService still accepts null values.
+4. Password gets stored in database as plain text --> Resolved
+
