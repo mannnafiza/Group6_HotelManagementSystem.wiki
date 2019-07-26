@@ -6,7 +6,7 @@
 
 ## Use Case Documentation
 
-###Use Cases
+
 
 [_Use Cases_](https://github.com/mannnafiza/Group6_HotelManagementSystem/wiki/Use-Cases)
 
