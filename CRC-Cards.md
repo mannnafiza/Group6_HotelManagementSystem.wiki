@@ -117,23 +117,35 @@
 ***
 ## Review Module
 
-![ReviewGUI](https://user-images.githubusercontent.com/50972639/61933654-3f36d480-af3b-11e9-831a-c657b1b9b50a.PNG)
-![Review](https://user-images.githubusercontent.com/50972639/61933658-42ca5b80-af3b-11e9-9174-a2c33de486de.PNG)
+![image](https://user-images.githubusercontent.com/50968138/61966373-57344580-af87-11e9-8327-65c7570b9337.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61966387-5ef3ea00-af87-11e9-8c4b-93b86dff18ad.png)
 
 ***
 
 ## Inventory Module
 
 
-![ManageInventory](https://user-images.githubusercontent.com/50972639/61933803-95a41300-af3b-11e9-961b-24740bfbbb34.PNG)
-![AddProperty](https://user-images.githubusercontent.com/50972639/61933816-9ccb2100-af3b-11e9-80af-5a4355b21b42.PNG)
-![OrderInventory](https://user-images.githubusercontent.com/50972639/61933821-9fc61180-af3b-11e9-9024-b86adc5ebb5a.PNG)
+![image](https://user-images.githubusercontent.com/50968138/61966449-7fbc3f80-af87-11e9-8c14-7d28a686a36f.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61966468-88147a80-af87-11e9-9dd9-d38e944b202f.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61966480-8fd41f00-af87-11e9-8715-2d71f7827cf7.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61966493-96fb2d00-af87-11e9-8463-84a8f7d911e9.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61966506-9febfe80-af87-11e9-90f1-f4dc544223e5.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61966524-a7130c80-af87-11e9-8327-a8800d069454.png)
+
+
 
 ***
 ## Room Service Module
 
+![image](https://user-images.githubusercontent.com/50968138/61966551-b8f4af80-af87-11e9-9687-de66a07f9003.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61966563-c1e58100-af87-11e9-9e08-ab2527b1f83c.png)
 
 
-
-![RoomService](https://user-images.githubusercontent.com/50972639/61933560-039c0a80-af3b-11e9-9bbb-9c09f5168a51.PNG)
 ***
