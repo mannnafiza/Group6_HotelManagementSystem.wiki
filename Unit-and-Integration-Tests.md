@@ -3,6 +3,8 @@
 
 ## BillingData Class
 
+![UnitTestBillingData](https://user-images.githubusercontent.com/50970066/61928572-b9f8f300-af2d-11e9-873a-4f70f4966586.PNG)
+
 ## Transaction Class
 
 ## Staff Class
