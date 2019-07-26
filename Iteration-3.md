@@ -6,7 +6,23 @@
 
 ## Use Case Documentation
 
+### Use Case 1: Admin Module
 
+### Use Case 2: Login Module
+
+### Use Case 3: Review Module
+
+### Use Case 4: Reservation Module
+
+### Use Case 5: Billing Module
+
+### Use Case 6: Report Module
+
+### Use Case 7: Room Service Module
+
+### Use Case 8: Inventory Module
+
+### Use Case 9: Staff Module
 ***
 
 
