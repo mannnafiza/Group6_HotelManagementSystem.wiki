@@ -58,6 +58,19 @@
 ![image](https://user-images.githubusercontent.com/50968138/61929113-6edfdf80-af2f-11e9-8f77-a1180a674fbc.png)
 
 ***
+## Review Class
+
+
+![image](https://user-images.githubusercontent.com/50968138/61929183-946ce900-af2f-11e9-9150-f5311d0a8f9f.png)
+
+***
+
+## RoomService Class
+
+
+![image](https://user-images.githubusercontent.com/50968138/61929211-ad759a00-af2f-11e9-8fc7-13dfa4aa31dd.png)
+
+![image](https://user-images.githubusercontent.com/50968138/61929238-b8c8c580-af2f-11e9-9702-d10a96cfa770.png)
 
 
 ***
