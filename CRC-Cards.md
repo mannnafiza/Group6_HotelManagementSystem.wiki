@@ -114,20 +114,6 @@
 
 ## Login and Registration Module
 
-![image](https://user-images.githubusercontent.com/50970066/61932974-8cb24200-af39-11e9-90ff-ab32c77f2888.png)
-
-![image](https://user-images.githubusercontent.com/50970066/61933074-cdaa5680-af39-11e9-80bf-50dc5a8b564d.png)
-
-![image](https://user-images.githubusercontent.com/50970066/61933091-dac74580-af39-11e9-8c86-8d4feaf2e9b8.png)
-
-![image](https://user-images.githubusercontent.com/50970066/61933119-ea468e80-af39-11e9-9116-18539c70bc39.png)
-
-
-![image](https://user-images.githubusercontent.com/50970066/61933128-f4688d00-af39-11e9-92e4-4ab25d7a1c25.png)
-
-
-![image](https://user-images.githubusercontent.com/50970066/61933146-ff232200-af39-11e9-97f7-693e63f77297.png)
-
 ![image](https://user-images.githubusercontent.com/50970066/61936939-97bda000-af42-11e9-9734-7daa2077e3d7.png)
 
 ![image](https://user-images.githubusercontent.com/50970066/61936958-a310cb80-af42-11e9-901c-5591d9ac7b37.png)
