@@ -232,6 +232,8 @@ Reports can be generated for:
 
 * all the reservation data
 
+* all the billing data
+
 * all the reviews provided by guests
 
 **Exceptions**:
