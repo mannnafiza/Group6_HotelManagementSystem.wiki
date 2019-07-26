@@ -40,10 +40,3 @@
 
 
 
-
-
-# Needs to be deleted after this, left for you incase u dnt hv backup
-![image](https://user-images.githubusercontent.com/50968138/61927035-03deda80-af28-11e9-9d98-358f8a8eb479.png)
-
-
-![image](https://user-images.githubusercontent.com/50968138/61927058-1a853180-af28-11e9-9e6f-1b9d4c318149.png)
